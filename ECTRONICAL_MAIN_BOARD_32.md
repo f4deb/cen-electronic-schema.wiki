@@ -1,14 +1,16 @@
- #1  Description de la carte Electronical Main Board
- ##1.1 Présentation
-	Cette carte a été conçu de le but de pouvoir contrôler un système mobile en mode autonome ou radio commandé. Il est indispensable que cette carte puisse contrôler différents périphériques avec des temps de réaction très cours et maîtrisable. 
-	Cette carte doit permettre de configurer le fonctionnement du robot à l'aide de 14 switchs.
-	Elle aura une interface visuelle permettant d'afficher des informations sur un afficheur  LCD 4*16.
+#1  Description de la carte Electronical Main Board
+##1.1 Présentation
+
+Cette carte a été conçue dans le but de pouvoir contrôler un système mobile en mode autonome 
+ou radio commandé. Il est indispensable que cette carte puisse contrôler différents périphériques avec 
+des temps de réaction très cours et maîtrisable.
+Cette carte doit permettre de configurer le fonctionnement du robot à l'aide de 14 switchs.
+Elle aura une interface visuelle permettant d'afficher des informations sur un afficheur  LCD 4*16.
 	Le Pic de cette carte sera le maitre des Bus I2C.
 	Les ports séries seront configurés ainsi : 
 
 
-
- ##1.2  Cahier des charges
+##1.2  Cahier des charges
 Cette carte doit :
 Définir une config sur 14bits
 Etre fixer sur 6 colonettes
@@ -24,22 +26,11 @@ Disposer d'une EEPROM
 Disposer d'un capteur de température
 Disposer d'une horloge RTC sauvegardée
 
+# 2  Schéma fonctionnel
 
+# 3  Schéma Structurel
 
-
-
-
-
-
-
- 2  Schéma fonctionnel
-
-
-
-
- 3  Schéma Structurel
-
- 4  PCB
+# 4  PCB
 
 
 
