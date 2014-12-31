@@ -342,20 +342,7 @@ LED2 devient RD11
 GO devient RG3
 SW13 devient RG2
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-V1.20
+V1-20
 - Espacer les connecteurs KK
 - Ajout Eeprom
 - Ajout capteur de température
