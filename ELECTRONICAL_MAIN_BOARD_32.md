@@ -27,6 +27,7 @@ Cette carte doit :
 - Disposer d'une horloge RTC sauvegardée
 
 # 2  Schéma fonctionnel
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/schemaStructurel1.png)
 
 # 3  Schéma Structurel
 
