@@ -1,4 +1,4 @@
-#1  Description de la carte Electronical Main Board
+#1  Description de la carte Electronical Main Board V1-30
 ##1.1 Présentation
 
 Cette carte a été conçue dans le but de pouvoir contrôler un système mobile en mode autonome 
@@ -327,20 +327,20 @@ I2C
 V1-00 =  V0-10 : Version de base
 
 V1-10 
-Empreinte RJ12:épaissir les pastilles
-Empreinte HE10 pastille carrée trou de 1mm
-Empreinte KK-4 et -3 trou de 1 mm
-NET switch blindage GND
-NET RJ12 fixation GND
-Connecteur 3,3V et 12V a rajouter
-I2C rajout de résistance de 200k sur EN et Vref2 sur PCA9306
-Déplacer via sous potar LCD
-Changer empreinte potar LCD
-Ajout led  + diviseur de tension pour le port entrée en 12V
-LED1 devient RC14
-LED2 devient RD11
-GO devient RG3
-SW13 devient RG2
+- Empreinte RJ12:épaissir les pastilles
+- Empreinte HE10 pastille carrée trou de 1mm
+- Empreinte KK-4 et -3 trou de 1 mm
+- NET switch blindage GND
+- NET RJ12 fixation GND
+- Connecteur 3,3V et 12V a rajouter
+- I2C rajout de résistance de 200k sur EN et Vref2 sur PCA9306
+- Déplacer via sous potar LCD
+- Changer empreinte potar LCD
+- Ajout led  + diviseur de tension pour le port entrée en 12V
+- LED1 devient RC14
+- LED2 devient RD11
+- GO devient RG3
+- SW13 devient RG2
 
 V1-20
 - Espacer les connecteurs KK
