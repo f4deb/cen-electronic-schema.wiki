@@ -42,29 +42,53 @@ Cette carte doit :
 # 6  Liste des commandes, nomenclature
 LABEL                  Valeur         Code commande   Fournisseur    P/U   QTY    Prix
 C1,C2,C3,C4,C5,       100n 0603                      Farnell              10
+
 C6,C7,C8,C10,C11   
+
 D3,D4,D7,D8,D9,       LED 0603 Vert                  Farnell               6
+
 D10,D11
+
 D2                    LED 0603 Rouge                 Farnell               1
+
 D5                    LED 0603 Bleu                  Farnell               1
+
 D1                    LED 0603 Orange                Farnell               1
+
 J1,J2,J3,J4,J6,J7     Colonette                      Farnell               6
+
 J5                    RJ12                          Farnell               1
+
 K1,K2,K3,K4,K5,       KK-3                          Farnell               7
+
 K6,K7
+
 L1                    15µH 1206                     Farnell               1
+
 P1                    HE10-16-D                     Farnell               1
+
 P2,P3,P4,P5,P6,P7     KK-4                          Farnell               6
+
 P8                    KK-2                          Farnell               1
+
 P9                    KK-5                          Farnell               1
+
 R1,R9,R10,R13,R14     1k                            Farnell               5
+
 R2,R3,R4,R6           330                           Farnell               4
+
 R5,R16,R17,R18,R19,   10k                           Farnell               15
+
 R20,R21, R22,R23,R24,
+
 R25,R26,R27,R28,R29
+
 R7,R8,R11,R12,R15     2,1k                          Farnell               5
+
 R30,R31,R32,R33       3,2k                          Farnell               4
+
 R34,R35, R36,R37K     1,5k                          Farnell               4
+
 
 # 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
