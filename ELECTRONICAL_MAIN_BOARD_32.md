@@ -39,17 +39,17 @@ Cette carte doit :
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D.png)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
 # 6  Liste des commandes, nomenclature
-LABEL
-Valeur
-Code commande
-Fournisseur
-Prix unitaire
-QTY
-Prix
-C1,C2,C3,C4,C5,C6,C7,C8, C10,C11
-100n 0603
+LABEL            Valeur      Code commande   Fournisseur    Prix unitaire QTY Prix
+C1,C2,C3,C4,C5,C6,C7,C8, C10,C11   100n 0603  Farnell
 
-Farnell
+
+
+
+
+
+
+
+
 
 10
 
