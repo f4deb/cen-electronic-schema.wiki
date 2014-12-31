@@ -8,6 +8,7 @@ des temps de réaction très cours et maîtrisable.
 - Elle aura une interface visuelle permettant d'afficher des informations sur un afficheur  LCD 4*16. 
 - Le Pic de cette carte sera le maitre des Bus I2C.
 - Les ports séries seront configurés ainsi : 
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/Rs232Config.png)
 
 
 ##1.2  Cahier des charges
