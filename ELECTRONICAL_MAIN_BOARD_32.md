@@ -32,44 +32,9 @@ Cette carte doit :
 
 # 4  PCB
 
+# 5  Vues 3D
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 5  Vues 3D
-
-
-
- 6  Liste des commandes, nomenclature
+# 6  Liste des commandes, nomenclature
 LABEL
 Valeur
 Code commande
@@ -240,16 +205,7 @@ Farnell
 
 
 
-
-
-
-
-
-
-
-
-
- 7  Validation de la carte
+# 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
 NE PAS METTRE LE CIE PIC32_64
 
@@ -366,9 +322,10 @@ INPUT CAN 1-2-3-4
 I2C
 
 
- 8  Change Logs :
+# 8  Change Logs :
 
 V1-00 =  V0-10 : Version de base
+
 V1-10 
 Empreinte RJ12:épaissir les pastilles
 Empreinte HE10 pastille carrée trou de 1mm
