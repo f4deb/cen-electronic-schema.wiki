@@ -28,11 +28,11 @@ Cette carte doit :
 - Disposer d'une horloge RTC sauvegardée
 
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/PIC32-PIC32.svg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32.svg)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/schemaStructurel2.png)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/schemaStructurel3.png)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/PIC32-PIC32.svg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/5vto3v3-5vto3v3.svg)
 # 4  PCB
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/pcb.png)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/implantation.png)
