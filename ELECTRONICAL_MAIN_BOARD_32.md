@@ -41,7 +41,7 @@ Cette carte doit :
 # 6  Liste des commandes, nomenclature
 
 
-LABEL | Valeur | Fournisseur | Code commande| P/U | QTY | Prix |
+LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
 D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 | |
