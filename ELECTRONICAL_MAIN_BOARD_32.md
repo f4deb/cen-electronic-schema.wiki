@@ -10,7 +10,6 @@ des temps de réaction très cours et maîtrisable.
 - Les ports séries seront configurés ainsi : 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/Rs232Config.png)
 
-
 ##1.2  Cahier des charges
 Cette carte doit :
 - Définir une config sur 14bits
@@ -41,23 +40,16 @@ Cette carte doit :
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
 # 6  Liste des commandes, nomenclature
 
-LABEL             |    Valeur         Code commande   Fournisseur    P/U   QTY    Prix
-C1,C2,C3,C4,C5,   |    100n 0603                      Farnell              10
 
-C6,C7,C8,C10,C11   
-D3,D4,D7,D8,D9,       LED 0603 Vert                  Farnell               6
-
-D10,D11
-
-D2                    LED 0603 Rouge                 Farnell               1
-
-D5                    LED 0603 Bleu                  Farnell               1
-
-D1                    LED 0603 Orange                Farnell               1
-
-J1,J2,J3,J4,J6,J7     Colonette                      Farnell               6
-
-J5                    RJ12                          Farnell               1
+LABEL | Valeur | Fournisseur | Code commande| P/U | QTY | Prix
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 |
+D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 |
+D2 | LED 0603 Rouge | Farnell | | | 1 |
+D5 | LED 0603 Bleu | Farnell | | | 1 |
+D1 | LED 0603 Orange | Farnell | | | 1 |
+J1,J2,J3,J4,J6,J7 | Colonette |Farnell | | | 6 |
+J5 | RJ12 | Farnell | | | 1 |
 
 K1,K2,K3,K4,K5,       KK-3                          Farnell               7
 
