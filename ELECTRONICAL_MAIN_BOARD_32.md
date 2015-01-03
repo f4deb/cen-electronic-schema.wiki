@@ -71,7 +71,7 @@ NE PAS METTRE LE CIE PIC32_64
 
 ### Alimentations
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power1.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power-1.jpg)
 
 Contrôle visuel.
 - Test de continuité , vérifier qu'il n'y ai pas de cour-circuit.
@@ -79,9 +79,9 @@ Contrôle visuel.
 - Test de la connexion +5VD et GND
 - Brancher P9 
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power2.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power-2.jpg)
 
-Verifier l'allumage des LEDs 5V et 3,3V
+Verifier l'allumage des LEDs +12V, 5V et 3,3V
 Débrancher P9 
 
 ### ICD3 PIC
