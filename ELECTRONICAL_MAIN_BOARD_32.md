@@ -40,8 +40,8 @@ Cette carte doit :
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D.png)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
-# 6  Liste des commandes, nomenclature
 
+# 6  Nomenclature
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -69,32 +69,28 @@ R34,R35, R36,R37K | 1,5k | Farnell | | | 4 | |
 NE PAS CONNECTER LES ALIMENTATIONS
 NE PAS METTRE LE CIE PIC32_64
 
-Alimentations
+### Alimentations
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power1.jpg)
 
 Contrôle visuel.
-Test de continuité , vérifier qu'il n'y ai pas de cour-circuit.
-Test de la connexion +3,3V et GND.
-Test de la connexion +5VD et GND
-Brancher P9 
+- Test de continuité , vérifier qu'il n'y ai pas de cour-circuit.
+- Test de la connexion +3,3V et GND.
+- Test de la connexion +5VD et GND
+- Brancher P9 
 
-
-
-
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power2.jpg)
 
 Verifier l'allumage des LEDs 5V et 3,3V
 
 Débrancher P9 
 
-
-
-ICD3 PIC
+### ICD3 PIC
 - Insérer la carte PIC32_64
-
 - Connecter le module ICD3 sur J5 
-
 - Brancher P9 
 
-- On voit par transparence les leds +5V et +3v3 de la carte ELECTRONICAL_MAIN_BOARD
+- On voit par transparence les leds +12V +5V et +3v3 de la carte ELECTRONICAL_MAIN_BOARD
 et la led 3v3 de la carte PIC32_64
 - Le message suivant s'affiche dans la page MPLAB
 
