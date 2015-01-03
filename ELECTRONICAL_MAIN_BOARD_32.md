@@ -94,7 +94,7 @@ Débrancher P9
 et la led 3v3 de la carte PIC32_64
 - Le message suivant s'affiche dans la page MPLAB
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mplab.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mplab.png)
 
 
 RS232 port 2 + RESET
