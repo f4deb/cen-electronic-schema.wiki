@@ -26,7 +26,7 @@ Cette carte doit :
 - Disposer d'un capteur de température
 - Disposer d'une horloge RTC sauvegardée
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mainboard.png)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mainboard1.png)
 
 # 2  Schéma fonctionnel
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32.svg)
