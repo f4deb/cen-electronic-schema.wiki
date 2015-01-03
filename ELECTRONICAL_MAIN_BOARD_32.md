@@ -82,7 +82,6 @@ Contrôle visuel.
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power2.jpg)
 
 Verifier l'allumage des LEDs 5V et 3,3V
-
 Débrancher P9 
 
 ### ICD3 PIC
@@ -97,44 +96,24 @@ et la led 3v3 de la carte PIC32_64
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mplab.png)
 
 
-RS232 port 2 + RESET
-- Configurer le logiciel Termite pour la liaison série comme ci-dessous
-- Charger dans le pic le programme : TEST ELECTRONICAL_MAIN_BOARD_32.mcp et integrer le fichier  testUartPic32.c dans Source Files
-
-Modifier le numéro de l'UART à tester, compiler et programmer le PIC.
-- Appuyer sur le bouton RESET               Le message suivant apparaît alors dans le terminal
-
-- Effectuer les deux dernières étapes en modifiant le numéro de l'UART afin de tester les quatre UART de la carte.  
-- UART1
-- UART2
-- UART5
-- UART6
-
-
-
-TEST DES LEDS
-- Changer le fichier source, compiler, et programmer le Pic32
--La séquence des leds est la suivante, elle comporte 6 phases en boucle avec une seconde entre chaque phase, cela permet de contrôler l'activation du quartz à 8Mhz.
+### RS232 + RESET
 
 
 
 
+### TEST DES LEDS
 
 
-
-
-
-
-Test des SWITCH
-- Changer le fichier source, compiler, et programmer le Pic32.
+### Test des SWITCHs
+.
 - Liste des informations envoyées sur la liaison série lors du changement d'état successif de chaque switch.
 
-Test du GO
+### Test du GO
 - NOGO         : Cavalier en position
 
 - Go              : Cavalier retiré
 
-AFFICHEUR
+### AFFICHEUR
 
 - Changer le fichier source, compiler, et programmer le Pic32.
 
@@ -143,7 +122,7 @@ ATTENTION AU SENS DE LA NAPPE
 - Regler RVAR1 pour avoir un bon contrastre.
 - Voici le résultat sur l'afficheur
 
-PWM
+### PWM
 - Changer le fichier source, compiler, et programmer le Pic32
 
 Positionner la sonde scope sur OC1
@@ -157,7 +136,7 @@ Effectuer la même opération sur les 3 ports PWM (OC1-OC2-OC5)
 
 
 
-INPUT CAN 1-2-3-4
+### INPUT CAN 1-2-3-4
 - Changer le fichier source, compiler, et programmer le Pic32
 - Insérer le cavalier sur CAN1 comme sur le croquis
 - La led bleu «LED1» s'allume lorsque le cavalier est en place
@@ -175,7 +154,7 @@ INPUT CAN 1-2-3-4
 
 
 
-I2C
+### I2C
 
 
 # 8  Change Logs :
