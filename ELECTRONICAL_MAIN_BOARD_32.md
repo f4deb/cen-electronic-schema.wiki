@@ -96,9 +96,34 @@ et la led 3v3 de la carte PIC32_64
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mplab.png)
 
 
-### RS232 + RESET
+### RESET + RS232
 
+Connecter le port série UART-2 et effectuer un Reset. 
+Le message *Go !* doit apparaitre.
 
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/RS232-debug1.png)
+
+Entrer la commande *Su* dans le terminal, le message suivant doit être retourné et finir par *aSu*
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/RS232-debug2.png)
+
+Connecter le port série UART-1 et effectuer un Reset.
+Le message *T1* doit apparaitre.
+Entrer la commande *Su* dans le terminal, le message suivant doit être retourné et finir par *aSu*
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/RS232-T1.png)
+
+Connecter le port série UART-5 et effectuer un Reset.
+Le message *T2* doit apparaitre.
+Entrer la commande *Su* dans le terminal, le message suivant doit être retourné et finir par *aSu*
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/RS232-T2.png)
+
+Connecter le port série UART-6 et effectuer un Reset.
+Le message *PC* doit apparaitre.
+Entrer la commande *Su* dans le terminal, le message suivant doit être retourné et finir par *aSu*
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/RS232-PC.png)
 
 
 ### TEST DES LEDS
