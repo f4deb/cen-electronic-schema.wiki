@@ -134,12 +134,16 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 
 ### Test des SWITCHs
 
-- Liste des informations envoyées sur la liaison série lors du changement d'état successif de chaque switch.
+- A chaque fois que la commande *cr* sera entrée dans le terminal, la valeure des switch sera retounée sur le teminal. Changer chaque switch un par un et verifier la lecture du résultat.
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t-switch.png)
 
 ### Test du GO
-- NOGO         : Cavalier en position
+- Positionner le cavalier sur *GO* et effectuer un reset. Attender le message ** Waiting start**. La led bleu est allumée.
+- Retirer le cavalier.
+- La led bleu s'éteind et le message **Go !** s'affiche
 
-- Go              : Cavalier retiré
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t-go.png)
 
 ### AFFICHEUR
 
