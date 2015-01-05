@@ -165,28 +165,28 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 - Entrer la commande **dr01**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN1 comme sur le croquis.
 - La led verte CAN1 s'allume lorsque le cavalier est en place.
-- Entrer la commande **dr01**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
+- Entrer la commande **dr01**, le Pic répond **ar03F0** +/-10. Tension lue -> 12V
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc1-.jpg)
 
 - Entrer la commande **dr02**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN2 comme sur le croquis
 - La led verte CAN2 s'allume lorsque le cavalier est en place.
-- Entrer la commande **dr02**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
+- Entrer la commande **dr02**, le Pic répond **ar03F0** +/-10. Tension lue -> 12V
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc2.jpg)
 
 - Entrer la commande **dr03**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN3 comme sur le croquis
 - La led verte CAN3 s'allume lorsque le cavalier est en place.
-- Entrer la commande **dr03**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
+- Entrer la commande **dr03**, le Pic répond **ar03F0** +/-10. Tension lue -> 12V
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc3.jpg)
 
 - Entrer la commande **dr04**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN4 comme sur le croquis
 - La led verte CAN4 s'allume lorsque le cavalier est en place.
-- Entrer la commande **dr04**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
+- Entrer la commande **dr04**, le Pic répond **ar03F0** +/-10. Tension lue -> 12V
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc4.jpg)
 
