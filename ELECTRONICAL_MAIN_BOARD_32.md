@@ -156,23 +156,19 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go2.png)
 
 ### PWM
-- Changer le fichier source, compiler, et programmer le Pic32
 
-Positionner la sonde scope sur OC1
-Voici le résultat sur le scope.
-Amplitude du signal 5V.
-Connecter le servomoteur.
-Masse côté du chiffre
-Le servomoteur se trouve en position central
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_servo.png)
 
-Effectuer la même opération sur les 3 ports PWM (OC1-OC2-OC5)
-
-
+- Connecter un servo sur chaque sortie et verifier le changement de position de droite à gauche sur chaque servo.
 
 ### INPUT CAN 1-2-3-4
-- Changer le fichier source, compiler, et programmer le Pic32
-- Insérer le cavalier sur CAN1 comme sur le croquis
-- La led bleu «LED1» s'allume lorsque le cavalier est en place
+
+- Insérer le cavalier sur CAN1 comme sur le croquis.
+- La led orange  «LED1» s'allume lorsque le cavalier est en place.
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc1.jpg)
+
+
 - Insérer le cavalier sur CAN2 comme sur le croquis
 
 - La led orange «LED2» s'allume lorsque le cavalier est en place
