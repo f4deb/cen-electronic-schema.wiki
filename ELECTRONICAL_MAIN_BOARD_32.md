@@ -95,6 +95,13 @@ et la led 3v3 de la carte PIC32_64
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mplab.png)
 
+### AFFICHEUR
+
+- Programmer le Pic32 avec le fichier : **TEST_ELECTRONICAL_MAIN_BOARD_V1-30.HEX**
+
+- Voici le résultat sur l'afficheur
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t-go.png)
+
 
 ### RESET + RS232
 - Retirer le cavalier du **GO**
@@ -140,19 +147,13 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 
 ### Test du GO
 - Positionner le cavalier sur **GO** et effectuer un reset. Attender le message **Waiting start**. La led bleu est allumée.
+
+[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go2.png)
+
 - Retirer le cavalier.
 - La led bleu s'éteind et le message **Go !** s'affiche
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.jpg)
-
-### AFFICHEUR
-
-- Changer le fichier source, compiler, et programmer le Pic32.
-
-- Brancher l'afficheur
-ATTENTION AU SENS DE LA NAPPE
-- Regler RVAR1 pour avoir un bon contrastre.
-- Voici le résultat sur l'afficheur
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.png)
 
 ### PWM
 - Changer le fichier source, compiler, et programmer le Pic32
