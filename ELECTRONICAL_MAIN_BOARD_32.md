@@ -143,7 +143,7 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 
 - A chaque fois que la commande *cr* sera entrée dans le terminal, la valeure des switch sera retounée sur le teminal. Changer chaque switch un par un et verifier la lecture du résultat.
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_switch.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_switchs.jpg)
 
 ### Test du GO
 - Positionner le cavalier sur **GO** et effectuer un reset. Attender le message **Waiting start**. La led bleu est allumée.
@@ -162,25 +162,33 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 - Connecter un servo sur chaque sortie et verifier le changement de position de droite à gauche sur chaque servo.
 
 ### INPUT CAN 1-2-3-4
-
+- Entrer la commande **dr01**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN1 comme sur le croquis.
-- La led orange  «LED1» s'allume lorsque le cavalier est en place.
+- La led verte CAN1 s'allume lorsque le cavalier est en place.
+- Entrer la commande **dr01**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc1.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc1-.jpg)
 
-
+- Entrer la commande **dr02**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN2 comme sur le croquis
+- La led verte CAN2 s'allume lorsque le cavalier est en place.
+- Entrer la commande **dr02**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
 
-- La led orange «LED2» s'allume lorsque le cavalier est en place
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc2.jpg)
 
+- Entrer la commande **dr03**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN3 comme sur le croquis
+- La led verte CAN3 s'allume lorsque le cavalier est en place.
+- Entrer la commande **dr03**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
 
-- La led orange «R/W» s'allume lorsque le cavalier est en place
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc3.jpg)
 
+- Entrer la commande **dr04**, le Pic répond **ar0000**. Tension lue -> 0V
 - Insérer le cavalier sur CAN4 comme sur le croquis
+- La led verte CAN4 s'allume lorsque le cavalier est en place.
+- Entrer la commande **dr04**, le Pic répond **ar03F2** +/-3. Tension lue -> 12V
 
-- Les 3 leds s'allument lorsque le cavalier est en place
-
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_adc4.jpg)
 
 
 ### I2C
