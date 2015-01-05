@@ -199,6 +199,11 @@ RTC Real Time Clock
 - Entrer la commande **Cr**, le Pic retourne l'heure et la date **aCrXX:XX:XX XX/XX/XX**.
 Effectuer plusieurs fois cette opération et contrôler l'évolution des secondes.
 
+EEPROM
+- Entrer la commande **Er0000** le Pic retourne la valeur contenue à l'adresse 0x0000.
+- Changer la valeur à a l'adresse 0x0000 avec la commande : **Ew000055** le pic renvoie **aEw**
+- Entrer la commande **Er0000** le Pic retourne la valeur **55** contenue à l'adresse 0x0000.
+
 # 8  Change Logs :
 
 V1-00 =  V0-10 : Version de base
