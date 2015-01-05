@@ -192,7 +192,12 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 
 
 ### I2C
+TEMPERATURE SENSOR
+- Entrer la commande **Tr**, le Pic répond **aTrXX**, il renvoie la température en °C.
 
+RTC Real Time Clock
+- Entrer la commande **Cr**, le Pic retourne l'heure et la date **aCrXX:XX:XX XX/XX/XX**.
+Effectuer plusieurs fois cette opération et contrôler l'évolution des secondes.
 
 # 8  Change Logs :
 
