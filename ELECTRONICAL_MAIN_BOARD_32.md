@@ -148,12 +148,12 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 ### Test du GO
 - Positionner le cavalier sur **GO** et effectuer un reset. Attender le message **Waiting start**. La led bleu est allumée.
 
-[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go2.png)
-
+[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_wait.png)
+[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.jpg)
 - Retirer le cavalier.
 - La led bleu s'éteind et le message **Go !** s'affiche
 
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.png)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go2.png)
 
 ### PWM
 - Changer le fichier source, compiler, et programmer le Pic32
