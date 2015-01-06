@@ -2,9 +2,9 @@
 ##1.1 Présentation
 
 Cette carte a été conçue dans le but de pouvoir contrôler un système mobile en mode autonome 
-ou radio commandé. Il est indispensable que cette carte puisse contrôler différents périphériques avec 
-des temps de réaction très cours et maîtrisable.
-- Cette carte doit permettre de configurer le fonctionnement du robot à l'aide de 14 switchs.
+ou radio-commandé. Il est indispensable que cette carte puisse contrôler différents périphériques avec 
+des temps de réactions très cours et maîtrisables.
+- Cette carte doit permettre de selectionner facilement le mode de fonctionnement du robot à l'aide de 14 switchs.
 - Elle aura une interface visuelle permettant d'afficher des informations sur un afficheur  LCD 4*16. 
 - Le Pic de cette carte sera le maitre des Bus I2C.
 - Les ports séries seront configurés ainsi : 
@@ -12,7 +12,7 @@ des temps de réaction très cours et maîtrisable.
 
 ##1.2  Cahier des charges
 Cette carte doit :
-- Définir une config sur 14bits
+- Définir une config sur 14 bits
 - Etre fixer sur 6 colonettes
 - Commander un afficheur à texte de 4*20 caractère avec le réglage du contraste sur la carte par potentiomètre
 - Disposer de 2 Bus I2C
@@ -74,7 +74,7 @@ NE PAS METTRE LE CIE PIC32_64
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power-1.jpg)
 
 Contrôle visuel.
-- Test de continuité , vérifier qu'il n'y ai pas de cour-circuit.
+- Test de continuité, vérifier qu'il n'y ai pas de cour-circuit.
 - Test de la connexion +3,3V et GND.
 - Test de la connexion +5VD et GND
 - Brancher P9 
@@ -135,7 +135,7 @@ Entrer la commande **Su** dans le terminal, le message retourné doit finir par 
 
 ### TEST DES LEDS
 
-- A chaque fois que la commande **DS0000** est entrée dans le terminal, le message retourné sera **aS**. 
+- A chaque fois que la commande **DS0000** est entrée dans le terminal, le message retourné sera **aDS**. 
 Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la commande.
 
 
