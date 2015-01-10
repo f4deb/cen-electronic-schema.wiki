@@ -10,7 +10,7 @@ des temps de réactions très cours et maîtrisables.
 - Les ports séries seront configurés ainsi : 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/Rs232Config.png)
 [[Image:mainboard.png|thumb|upright=(facultatif)|alt=Texte alternatif|Légende]]
-[[Fichier:mainboard.png|vignette|alt=Un ruban de pellicule de film déroulé|Une pellicule.]]
+
 
 ===1.2  Cahier des charges===
 Cette carte doit :
