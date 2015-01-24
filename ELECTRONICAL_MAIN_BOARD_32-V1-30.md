@@ -1,5 +1,5 @@
-==1  Description de la carte Electronical Main Board V1-30==
-===1.1 Présentation===
+#1  Description de la carte Electronical Main Board V1-30
+##1.1 Présentation
 
 Cette carte a été conçue dans le but de pouvoir contrôler un système mobile en mode autonome 
 ou radio-commandé. Il est indispensable que cette carte puisse contrôler différents périphériques avec 
@@ -9,10 +9,8 @@ des temps de réactions très cours et maîtrisables.
 - Le Pic de cette carte sera le maitre des Bus I2C.
 - Les ports séries seront configurés ainsi : 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/Rs232Config.png)
-[[Image:mainboard.png|thumb|upright=(facultatif)|alt=Texte alternatif|Légende]]
 
-
-===1.2  Cahier des charges===
+##1.2  Cahier des charges
 Cette carte doit :
 - Définir une config sur 14 bits
 - Etre fixer sur 6 colonettes
@@ -30,20 +28,20 @@ Cette carte doit :
 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/mainboard1.png)
 
-==2  Schéma fonctionnel==
+# 2  Schéma fonctionnel
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32.svg)
 
-==3  Schéma Structurel==
+# 3  Schéma Structurel
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/PIC32-PIC32.svg)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/5vto3v3-5vto3v3.svg)
-==4  PCB==
+# 4  PCB
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-F_SilkS.svg)
-==5  Vues 3D==
+# 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D.png)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
 
-==6  Nomenclature==
+# 6  Nomenclature
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -67,7 +65,7 @@ R7,R8,R11,R12,R15 | 2,1k | Farnell | | | 5 | |
 R30,R31,R32,R33 | 3,2k | Farnell | | | 4| |
 R34,R35, R36,R37K | 1,5k | Farnell | | | 4 | |
 
-==7  Validation de la carte==
+# 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
 NE PAS METTRE LE CIE PIC32_64
 
@@ -206,7 +204,7 @@ EEPROM
 - Changer la valeur à a l'adresse 0x0000 avec la commande : **Ew000055** le pic renvoie **aEw**
 - Entrer la commande **Er0000** le Pic retourne la valeur **55** contenue à l'adresse 0x0000.
 
-==8  Change Logs==
+# 8  Change Logs :
 
 V1-00 =  V0-10 : Version de base
 
@@ -234,6 +232,6 @@ V1-20
 - Passer résistance de tirage à 5V pour les OC
 - Ajout LED 12V
 
-==9 PHOTOS==
+#9 PHOTOS
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/m1.jpg)
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/m2.jpg)
