@@ -22,17 +22,17 @@ Cette carte doit :
 - Disposer d'une horloge RTC sauvegardée
 
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/motor_board_32/MOTOR_BOARD.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/Motor Board.svg)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/PIC32-PIC32.svg)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/5vto3v3-5vto3v3.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/PIC-PIC32MX.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/MOTOR-MOTOR.svg)
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-F_SilkS.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/ELECTRONICAL_MAIN_BOARD_32-F_SilkS.svg)
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D.png)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
+![](http://f4deb.free.fr/wiki/img/motor_board/3D.png)
+![](http://f4deb.free.fr/wiki/img/motor_board/3D1.png)
 
 # 6  Nomenclature
 
