@@ -1,4 +1,4 @@
-#1  Description de la carte Motor_Board_32 V3-40
+#1  Description de la carte Motor_Board_32 V3-41
 ##1.1 Présentation
 
 Cette carte a été conçue afin de pouvoir commander la vitesse et le sens de rotation de deux moteurs. De plus, elle pourra permettre d'asservir ces deux moteurs par l'intermédiaire de codeurs incrémentaux.
