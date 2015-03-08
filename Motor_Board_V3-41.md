@@ -71,4 +71,9 @@ R70 | 10k 1206 | Farnell | | | 1 | |
 SW2 | SWITCH | Farnell | | | 1 | |
 U1,U14 | PCA9306 | Farnell | 2126364 | 1,81 € | 2 | 3,62 € |
 U2 | HCTL2032-SC| Farnell |  | | 1 | |
-U3 | 74HC02 SO14 | Farnell | | | 2 | |
+U3,U6 | 74HC02 SO14 | Farnell | | | 2 | |
+U4,U5,U7,U8 | LM5104 | Farnell | 8181390 | 5,10 € | 4 | 20,40 € |
+U9 | 24C512 | Farnell | | | 1 | |
+U10 | PIC32MX795F512H | Farnell | 1778989 | 9,50 € | 1 | 9,50 € |
+U11,U12,U13,U14 | 74LVCC3245 | Farnell | 1287636 | 1,42 € | 4 | 4,26 € |
+X1 | CRISTAL 32,768Khz | Farnell | | | 1 | |
