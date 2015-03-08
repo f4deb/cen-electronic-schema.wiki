@@ -65,7 +65,7 @@ R33,R58 | 4k7 0603 | Farnell | | | 2 | |
 R34,R39,R40,R41,R42,R48,R49,R56,R63 | 1k 0603 | Farnell | | | 6 | |
 R43,R68 | 200k 0603 | Farnell | | | 2 | |
 R44,R45,R64,R65,R66,R67 | 2k1 0603 | Farnell | | | 6 | |
-R46,R47,R59,R60,R61,R62 | 3k3 0603 | Farnell | | | 6 | |
+R46,R47,R59,R60,R61,R62 | 3k3 0603 | Farnell | 1469793 | 0,0208 € | 6 | 0,1248 € |
 R69 | 150 0603 | Farnell | | | 1 | |
 R70 | 10k 1206 | Farnell | | | 1 | |
 SW2 | SWITCH | Farnell | | | 1 | |
