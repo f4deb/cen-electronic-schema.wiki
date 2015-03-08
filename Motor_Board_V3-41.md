@@ -48,3 +48,11 @@ D2,D3,D4,D5,D6,D7,D19,D21 | LED 0603 Jaune | Farnell | | | 8 | |
 D8,D9,D10,D11,D12,D13,D14,D15 | LL4148| Farnell | | | 8 | |
 D20,D22 | LED 0603 Rouge| Farnell | | | 2 | |
 J1 | RJ12 Vertical | Farnell | 3938414 | 1,14 € | 1 | 1,14 € |
+K2,K3,P2,P5,P7,P8,P11 | EMBASE MALE KK DROITE 4 VOIES | Farnell | 1360132 | 0,576 € | 7 | 4,032 € |
+K4,K5 | EMBASE MALE KK DROITE 3 VOIES | Farnell |  | | 2 | |
+K6,K7,K8,K9 | Colonettes | Farnell |  | | 4 | |
+K10 | EMBASE MALE KK DROITE 2 VOIES | Farnell |  | | 1 | |
+P1,P3,P9,P10 | CAVALIER| Farnell |  | | 4 | |
+P6 | EMBASE MALE KK DROITE 5 VOIES | Farnell |  | | 1 | |
+Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8 | IRFIZ34NPBF | Farnell | 8649111 | 1,25 € | 8 | 10€ |
+
