@@ -28,7 +28,7 @@ Cette carte doit :
 ![](http://f4deb.free.fr/wiki/img/motor_board/PIC-PIC32MX.svg)
 ![](http://f4deb.free.fr/wiki/img/motor_board/MOTOR-MOTOR.svg)
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/motor_board/Motor Board-Dessus.svg.svg)
+![](http://f4deb.free.fr/wiki/img/motor_board/Motor Board-Dessus.svg)
 ![](http://f4deb.free.fr/wiki/img/motor_board/Motor Board-F_SilkS.svg)
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_3D_1.png)
