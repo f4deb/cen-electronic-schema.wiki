@@ -31,8 +31,8 @@ Cette carte doit :
 ![](http://f4deb.free.fr/wiki/img/motor_board/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
 ![](http://f4deb.free.fr/wiki/img/motor_board/ELECTRONICAL_MAIN_BOARD_32-F_SilkS.svg)
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/motor_board/3D.png)
-![](http://f4deb.free.fr/wiki/img/motor_board/3D1.png)
+![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_3D_1.png)
+![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_3D_2.png)
 
 # 6  Nomenclature
 
