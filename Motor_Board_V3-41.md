@@ -38,7 +38,11 @@ Cette carte doit :
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
+C1,C19 | 1500u | Farnell | 2326215 | 1,30 € | 2 | 2,60 € |
+C2,C3,C4,C5,C6,C7,C8,C10,C11,C12,C13,C14,C15,C16,C17,C21 | 100n 0603 | Farnell | | | 16 | |
+C18 | 47u 1812 | Farnell | | | 1 | |
+C20,C22 | 10F | Farnell | | | 2 | |
+C23 | 10p | Farnell | | | 1 | |
 D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 | |
 D2 | LED 0603 Rouge | Farnell | | | 1 | |
 D5 | LED 0603 Bleu | Farnell | | | 1 | |
