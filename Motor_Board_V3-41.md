@@ -88,8 +88,8 @@ NE PAS METTRE LE CIE PIC32_64
 ### Alimentations
 
 Contrôle visuel.
-- Test de continuité, vérifier qu'il n'y ai pas de cour-circuit.
-- Test de la connexion +3,3V et GND.
+- Test de continuité, vérifier qu'il n'y ai pas de cour-circuit 
+- Test de la connexion +3,3V et GND 
 - Test de la connexion +5VD et GND
 
 - Brancher P6 
