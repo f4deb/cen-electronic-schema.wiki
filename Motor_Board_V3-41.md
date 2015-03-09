@@ -77,3 +77,37 @@ U9 | 24C512 | Farnell | | | 1 | |
 U10 | PIC32MX795F512H | Farnell | 1778989 | 9,50 € | 1 | 9,50 € |
 U11,U12,U13,U14 | 74LVCC3245 | Farnell | 1287636 | 1,42 € | 4 | 4,26 € |
 X1 | CRISTAL 32,768Khz | Farnell | | | 1 | |
+
+# 7  Validation de la carte
+
+![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_global.jpg)
+
+NE PAS CONNECTER LES ALIMENTATIONS
+NE PAS METTRE LE CIE PIC32_64
+
+### Alimentations
+
+Contrôle visuel.
+- Test de continuité, vérifier qu'il n'y ai pas de cour-circuit.
+- Test de la connexion +3,3V et GND.
+- Test de la connexion +5VD et GND
+
+- Brancher P6 
+
+
+### Programmation
+- Brancher P6 
+- Connecter l'ICD
+- Mettre sous tension
+- Charger l'application "MOTOR_BOARD_3_41_TEST.HEX"
+
+### Test UART + RESET
+- Brancher P8 "UART-2"
+- Appuyer sur le Reset
+
+![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_reset.png)
+
+
+
+
+
