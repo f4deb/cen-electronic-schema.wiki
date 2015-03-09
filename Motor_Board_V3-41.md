@@ -105,9 +105,8 @@ Contrôle visuel.
 - Connecter le terminal sur P5 "UART-5" 
 - Dans le terminal, entrer la commande suivante : **Su** 
 - Le terminal renvoie **aSu** 
-
-- Charger l'application **MOTOR_BOARD_3_41_TEST.HEX**
-- Brancher P8 "UART-2"
+- Charger l'application **MOTOR_BOARD_3_41_TEST.HEX** 
+- Brancher P8 "UART-2" 
 - Appuyer sur le Reset, le message suivant doit apparaire :
 
 ![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_reset.png)
