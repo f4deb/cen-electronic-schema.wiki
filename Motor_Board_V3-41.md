@@ -99,13 +99,21 @@ Contrôle visuel.
 - Brancher P6 
 - Connecter l'ICD
 - Mettre sous tension
-- Charger l'application "MOTOR_BOARD_3_41_TEST.HEX"
+- Charger l'application **MOTOR_BOARD_3_41_TEST.HEX**
 
 ### Test UART + RESET
 - Brancher P8 "UART-2"
-- Appuyer sur le Reset
+- Appuyer sur le Reset, le message suivant doit apparaire :
 
 ![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_reset.png)
+
+- Dans le terminal, entrer la commande suivante : **Su**
+- A la fin du message, le terminal renvoie **aSu**
+
+
+- Connecter le terminal sur P2 "UART-1"
+- Dans le terminal, entrer la commande suivante : **Su**
+- Le terminal renvoie **aSu**
 
 
 
