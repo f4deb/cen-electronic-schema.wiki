@@ -99,9 +99,14 @@ Contrôle visuel.
 - Brancher P6 
 - Connecter l'ICD
 - Mettre sous tension
-- Charger l'application **MOTOR_BOARD_3_41_TEST.HEX**
 
 ### Test UART + RESET
+- Charger l'application **MOTOR_BOARD_3_41_TEST_UART5.HEX** 
+- Connecter le terminal sur P5 "UART-5"
+- Dans le terminal, entrer la commande suivante : **Su**
+- Le terminal renvoie **aSu**
+
+- Charger l'application **MOTOR_BOARD_3_41_TEST.HEX**
 - Brancher P8 "UART-2"
 - Appuyer sur le Reset, le message suivant doit apparaire :
 
@@ -110,10 +115,11 @@ Contrôle visuel.
 - Dans le terminal, entrer la commande suivante : **Su**
 - A la fin du message, le terminal renvoie **aSu**
 
-
 - Connecter le terminal sur P2 "UART-1"
 - Dans le terminal, entrer la commande suivante : **Su**
 - Le terminal renvoie **aSu**
+
+
 
 
 
