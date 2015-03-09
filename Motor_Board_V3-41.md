@@ -102,9 +102,9 @@ Contrôle visuel.
 
 ### Test UART + RESET
 - Charger l'application **MOTOR_BOARD_3_41_TEST_UART5.HEX** 
-- Connecter le terminal sur P5 "UART-5"
-- Dans le terminal, entrer la commande suivante : **Su**
-- Le terminal renvoie **aSu**
+- Connecter le terminal sur P5 "UART-5" 
+- Dans le terminal, entrer la commande suivante : **Su** 
+- Le terminal renvoie **aSu** 
 
 - Charger l'application **MOTOR_BOARD_3_41_TEST.HEX**
 - Brancher P8 "UART-2"
