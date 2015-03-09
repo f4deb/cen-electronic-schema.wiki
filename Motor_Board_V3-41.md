@@ -111,12 +111,12 @@ Contrôle visuel.
 
 ![](http://f4deb.free.fr/wiki/img/motor_board/motor_board_reset.png)
 
-- Dans le terminal, entrer la commande suivante : **Su**
-- A la fin du message, le terminal renvoie **aSu**
+- Dans le terminal, entrer la commande suivante : **Su** 
+- A la fin du message, le terminal renvoie **aSu** 
 
-- Connecter le terminal sur P2 "UART-1"
-- Dans le terminal, entrer la commande suivante : **Su**
-- Le terminal renvoie **aSu**
+- Connecter le terminal sur P2 "UART-1" 
+- Dans le terminal, entrer la commande suivante : **Su** 
+- Le terminal renvoie **aSu** 
 
 
 
