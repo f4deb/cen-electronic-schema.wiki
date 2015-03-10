@@ -125,11 +125,16 @@ Contrôle visuel.
 - Connecter P4
 - Vérifier que les quatres leds D19,D20,D21,D22 sont éteintes
 
+- Dans le terminal, entrer la commande suivante : **mw1010** 
+- Le terminal renvoie **amw** 
+- les leds rouges D19 et D21 s'allument faiblement.
+- Dans le terminal, entrer la commande suivante : **mw7F7F** 
+- Le terminal renvoie **amw** 
+- les leds rouges D19 et D21 s'allument fortement.
 
-
-
-
-
-
-
-
+- Dans le terminal, entrer la commande suivante : **mwF0F0** 
+- Le terminal renvoie **amw** 
+- les leds orange D20 et D22 s'allument faiblement.
+- Dans le terminal, entrer la commande suivante : **mw8080** 
+- Le terminal renvoie **amw** 
+- les leds rouges D20 et D22 s'allument fortement.
