@@ -137,3 +137,5 @@ Contrôle visuel.
 - Dans le terminal, entrer la commande suivante : **mw8080** 
 - Le terminal renvoie **amw** 
 - les leds rouges D20 et D22 s'allument fortement
+
+- Connecter les moteurs. Dans le temrinal entrer différentes commandes et vérifier le sens et la variation de vitesse des moteurs
