@@ -44,9 +44,9 @@ C18 | 47u 1812 | Farnell | | | 1 | |
 C20,C22 | 10F | Farnell | | | 2 | |
 C23 | 10p | Farnell | | | 1 | |
 D1,D16,D17,D18 | LED 0603 Vert | Farnell | | | 1 | |
-D2,D3,D4,D5,D6,D7,D19,D21 | LED 0603 Jaune | Farnell | | | 8 | |
+D2,D3,D4,D5,D6,D7,D20,D22 | LED 0603 Jaune | Farnell | | | 8 | |
 D8,D9,D10,D11,D12,D13,D14,D15 | LL4148| Farnell | | | 8 | |
-D20,D22 | LED 0603 Rouge| Farnell | | | 2 | |
+D19,D21 | LED 0603 Rouge| Farnell | | | 2 | |
 J1 | RJ12 Vertical | Farnell | 3938414 | 1,14 € | 1 | 1,14 € |
 K2,K3,P2,P5,P7,P8,P11 | EMBASE MALE KK DROITE 4 VOIES | Farnell | 1360132 | 0,576 € | 7 | 4,032 € |
 K4,K5 | EMBASE MALE KK DROITE 3 VOIES | Farnell |  | | 2 | |
