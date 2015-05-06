@@ -63,10 +63,11 @@ P9 | KK-5 | Farnell | | | 1 | |
 R1,R9,R10,R13,R14 | 1k | Farnell | | | 5 | |
 R2,R3,R4,R6 | 330 | Farnell | | | 4 | |
 R5,R16,R17,R18,R19,R20,R21, R22,R23,R24,R25,R26,R27,R28,R29 | 10k | Farnell | | | 15 | |
-R7,R8,R11,R12 | 2,1k | Farnell | | | 4 | |
-R30,R31,R32,R33,R44 | 3,3k | Farnell | | | 5| |
-R34,R35, R36,R37K | 1,5k | Farnell | | | 4 | |
+R7,R8,R11,R12 | 2.1k | Farnell | | | 4 | |
+R30,R31,R32,R33,R44 | 3.3k | Farnell | | | 5| |
+R34,R35, R36,R37K | 1.5k | Farnell | | | 4 | |
 R38,R39 | 200k | Farnell | | | 2 | |
+R40,R41,R42,R43 | 4.7k | Farnell | | | 4 | |
 
 # 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
