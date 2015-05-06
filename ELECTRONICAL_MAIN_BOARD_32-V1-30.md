@@ -46,6 +46,7 @@ Cette carte doit :
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
+C9,C13 | 10F | Farnell | | | 2 | |
 C12 | 10p 0603 | Farnell | | | 1 | |
 D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 | |
 D2 | LED 0603 Rouge | Farnell | | | 1 | |
