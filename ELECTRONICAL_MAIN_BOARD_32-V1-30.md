@@ -64,6 +64,7 @@ R5,R16,R17,R18,R19,R20,R21, R22,R23,R24,R25,R26,R27,R28,R29 | 10k | Farnell | | 
 R7,R8,R11,R12 | 2,1k | Farnell | | | 4 | |
 R30,R31,R32,R33,R44 | 3,3k | Farnell | | | 5| |
 R34,R35, R36,R37K | 1,5k | Farnell | | | 4 | |
+R38,R39 | 200k | Farnell | | | 2 | |
 
 # 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
