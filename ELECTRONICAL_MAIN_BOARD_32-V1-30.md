@@ -52,6 +52,7 @@ D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 | |
 D2 | LED 0603 Rouge | Farnell | | | 1 | |
 D5 | LED 0603 Bleu | Farnell | | | 1 | |
 D1 | LED 0603 Orange | Farnell | | | 1 | |
+D13 | B140 | Farnell | | | 1 | |
 J1,J2,J3,J4,J6,J7 | Colonette |Farnell | | | 6 | |
 J5 | RJ12 | Farnell | | | 1 | |
 K1,K2,K3,K4,K5,K6,K7 | KK-3 | Farnell | | | 7 | | 
@@ -73,6 +74,7 @@ U2,U3,U6 | 74LVCC3245 | Farnell | | | 3 | |
 U4,U5 | PCA9306 | Farnell | | | 2 | |
 U7 | 24C512 | Farnell | | | 1 | |
 U8 | 75LMADP | Farnell | | | 1 | |
+X1 | 32.768khz | Farnell | | | 1 | |
 
 # 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
