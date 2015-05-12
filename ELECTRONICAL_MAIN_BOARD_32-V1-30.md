@@ -69,6 +69,10 @@ R34,R35, R36,R37K | 1.5k 0603 | Farnell | | | 4 | |
 R38,R39 | 200k 0603 | Farnell | | | 2 | |
 R40,R41,R42,R43 | 4.7k 0603 | Farnell | | | 4 | |
 R46 | 150 0603 | Farnell | | | 4 | |
+U2,U3,U6 | 74LVCC3245 | Farnell | | | 3 | |
+U4,U5 | PCA9306 | Farnell | | | 2 | |
+U7 | 24C512 | Farnell | | | 1 | |
+U8 | 75LMADP | Farnell | | | 1 | |
 
 # 7  Validation de la carte
 NE PAS CONNECTER LES ALIMENTATIONS
