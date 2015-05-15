@@ -19,6 +19,25 @@
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+C1,C3,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16 | 100n 0603 | Farnell | | | 13 | |
+C2,C5 | 27p 0603 | Farnell | | | 2 | |
+C4,c17,c18 | 10uF/10v | Farnell | | | 3 | |
+D1,D2,D3,D4,D5 | LED VERT 0603 | Farnell | | | 5 | |
+L1,L2 | 39uH 2020| Farnell | | | 2 | |
+P1 | USB-B | Farnell | | | 1 | |
+P2,P3,P4,P5 | NSK254-4C | Gotronic | 48712 | 0,12 | 4 | 2,40 |
+R1,R2,R3 | 10k 0603 | Farnell | | | 3 | |
+R4 | 2.2k 0603 | Farnell | | | 1 | |
+R5 | 12k 0603 | Farnell | | | 1 | |
+R6,R9,R9,R10,R11 | 1k 0603 | Farnell | | | 5 | |
+R7 | 470 0603 | Farnell | | | 1 | |
+U1 | 93C46 | Farnell | | | 1 | |
+U2 | LM1117 | Farnell | | | 1 | |
+U3 | FT4232-HL | Farnell | | | 1 | |
+U4 | 74HC02 | Farnell | | | 1 | |
+U5,U6 | 74LVCC3245 | Farnell | | | 2 | |
+X1 | 12Mhz HC49V | Farnell | | | 1 | |
+
 
 # 7  Validation de la carte
 
