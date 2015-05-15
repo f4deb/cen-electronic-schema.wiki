@@ -19,7 +19,7 @@
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-C1,C3,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16 | 100n 0603 | Farnell | | | 13 | |
+C1,C3,C6,C7,C8,C9,C10, C11,C12,C13,C14,C15,C16 | 100n 0603 | Farnell | | | 13 | |
 C2,C5 | 27p 0603 | Farnell | | | 2 | |
 C4,c17,c18 | 10uF/10v | Farnell | | | 3 | |
 D1,D2,D3,D4,D5 | LED VERT 0603 | Farnell | | | 5 | |
