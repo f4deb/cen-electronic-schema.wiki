@@ -12,7 +12,7 @@
 
 # 4  PCB
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
-
+![](https://github.com/f4deb/wiki-img/blob/master/USB_TO_4UART/USB_TO_4UART_BOARD-B_Cu.svg)
 # 5  Vues 3D
 
 
