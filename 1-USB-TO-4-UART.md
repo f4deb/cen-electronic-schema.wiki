@@ -11,6 +11,7 @@
 # 3  Schéma Structurel
 
 # 4  PCB
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
 
 # 5  Vues 3D
 
