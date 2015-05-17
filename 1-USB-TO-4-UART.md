@@ -8,7 +8,10 @@ Cette carte va permettre de relier jusqu'à 4 ports séries avec un seul port US
 
 Cette carte sera composé: 
 
-d'un FT4232 pour le coeur
+- Un FT4232 pour le coeur
+- Un connecteur USB type B pour sa robustesse
+- 4 connecteurs type nsk254 de chez Gotronic
+- 4 colonnette pour la fixation.
 
 
 # 2  Schéma fonctionnel
