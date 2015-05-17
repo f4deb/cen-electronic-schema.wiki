@@ -9,12 +9,15 @@
 
 
 # 3  Schéma Structurel
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD.svg)
 
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
-![](https://github.com/f4deb/wiki-img/blob/master/USB_TO_4UART/USB_TO_4UART_BOARD-B_Cu.svg)
-# 5  Vues 3D
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD-F_Cu.svg)
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD-B_SilkS.svg)
 
+# 5  Vues 3D
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_1.png)
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_2.png)
 
 # 6  Nomenclature
 
