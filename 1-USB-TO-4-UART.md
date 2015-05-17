@@ -68,7 +68,14 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
  V0-10 : Version de base
 
  V1-00 : 
+Empreinte Quartz 12 Mhz à revoir HC49
+Manque self sur patte 4 et 9 de U3 + manque condo
+Manque led 5V
+Manque connexion +5VD
+Broche "DIR" de U6 passe à la masse
 
+ V1-10
+Rxd1 à 4 pull up à 47k
 
 
 #9 PHOTOS
