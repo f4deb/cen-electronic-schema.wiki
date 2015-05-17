@@ -11,7 +11,7 @@ Cette carte sera composé:
 - Un FT4232 pour le coeur
 - Un connecteur USB type B pour sa robustesse
 - 4 connecteurs type nsk254 de chez Gotronic
-- 4 colonnette pour la fixation.
+- 4 colonnettes pour la fixation.
 
 
 # 2  Schéma fonctionnel
@@ -53,6 +53,14 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
 
 
 # 7  Validation de la carte
+
+- Contrôler la présence de court-circuit sur les alimentations 3.3V 5V et 1.8V.
+- Connecter le port USB et vérifier l'allumage de la led verte D1.
+- Contrôler l'appartion de 4 ports série suplémentaires.
+- Relier les ports séries 1 et 2.
+- A l'aide de deux terminaux, échanger des caractères.
+- Relier les ports séries 3 et 4.
+- A l'aide de deux terminaux, échanger des caractères.
 
 
 # 8  Change Logs :
