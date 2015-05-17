@@ -1,8 +1,14 @@
 #1  Description de la carte USB TO 4 UART V0-10
 ##1.1 Présentation
 
+Cette carte va permettre de relier jusqu'à 4 ports séries avec un seul port USB.
+
 
 ##1.2  Cahier des charges
+
+Cette carte sera composé: 
+
+d'un FT4232 pour le coeur
 
 
 # 2  Schéma fonctionnel
