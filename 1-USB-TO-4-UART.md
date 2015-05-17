@@ -67,6 +67,8 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
 
  V0-10 : Version de base
 
+ V1-00 : 
+
 
 
 #9 PHOTOS
