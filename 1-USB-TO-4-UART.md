@@ -15,7 +15,7 @@ Cette carte sera composé:
 
 
 # 2  Schéma fonctionnel
-
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART.png)
 
 # 3  Schéma Structurel
 ![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD.svg)
