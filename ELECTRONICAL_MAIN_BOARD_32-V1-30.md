@@ -62,6 +62,7 @@ P2,P3,P4,P5,P6,P7 | KK-4 | GOTRONIC | | | 6 | |
 P8 | Barrette secable | Farnell | | | 1 | |
 P9 | KK-5 | GOTRONIC | | | 1 | |
 P10,P11 | KK-2 | GOTRONIC | | | 2 | |
+Q1,Q2,Q3,Q4 | BSS123 | Farnell | | | 4 | |
 R1,R9,R10,R13,R14 | 1k | Farnell | | | 5 | |
 R2,R3,R4,R6 | 330 | Farnell | | | 4 | |
 R5,R16,R17,R18,R19,R20,R21, R22,R23,R24,R25,R26,R27,R28,R29 | 10k 0603 | Farnell | | | 15 | |
@@ -72,11 +73,14 @@ R38,R39 | 200k 0603 | Farnell | | | 2 | |
 R40,R41,R42,R43 | 4.7k 0603 | Farnell | | | 4 | |
 R46 | 150 0603 | Farnell | | | 4 | |
 RVAR1 | R-ADJ 4.7k | Farnell | | | 1 | |
-Q1,Q2,Q3,Q4 | BSS123 | Farnell | | | 4 | |
+SW1 | switch piano 6 | Farnell | | | 1 | |
+SW2 | switch | Farnell | | | 1 | |
+SW3 | switch piano 8 | Farnell | | | 1 | |
 U2,U3,U6 | 74LVCC3245 | Farnell | | | 3 | |
 U4,U5 | PCA9306 | Farnell | | | 2 | |
 U7 | 24C512 | Farnell | | | 1 | |
 U8 | 75LMADP | Farnell | | | 1 | |
+U9 | PCF8563 | Farnell | | | 1 | |
 X1 | 32.768khz | Farnell | | | 1 | |
 
 # 7  Validation de la carte
