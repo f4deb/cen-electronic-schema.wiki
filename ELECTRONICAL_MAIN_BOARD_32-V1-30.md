@@ -48,7 +48,7 @@ LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
 C9,C13 | 10F | Farnell | | | 2 | |
 C12 | 10p 0603 | Farnell | | | 1 | |
-D3,D4,D7,D8,D9,D10,D11 | LED 0603 Vert | Farnell | | | 7 | |
+D3,D4,D7,D8,D9,D10,D11,D12 | LED 0603 Vert | Farnell | | | 8 | |
 D2 | LED 0603 Rouge | Farnell | | | 1 | |
 D5 | LED 0603 Bleu | Farnell | | | 1 | |
 D1 | LED 0603 Orange | Farnell | | | 1 | |
@@ -56,7 +56,7 @@ D13 | B140 | Farnell | | | 1 | |
 J1,J2,J3,J4,J6,J7 | Colonette |Farnell | | | 6 | |
 J5 | RJ12 | Farnell | | | 1 | |
 K1,K2,K3,K4,K5,K6,K7 | KK-3 | Farnell | | | 7 | | 
-L1 | 15µH 1206 | Farnell | | | 1 | |
+L1 | FERRITE 120Ohms 1206 | Farnell | | | 1 | |
 P1 | HE10-16-D | Farnell | | | 1 | |
 P2,P3,P4,P5,P6,P7 | KK-4 | Farnell | | | 6 | |
 P8 | KK-2 | Farnell | | | 1 | |
