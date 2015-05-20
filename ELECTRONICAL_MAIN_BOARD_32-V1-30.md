@@ -55,12 +55,13 @@ D1 | LED 0603 Orange | Farnell | | | 1 | |
 D13 | B140 | Farnell | | | 1 | |
 J1,J2,J3,J4,J6,J7 | Colonette |Farnell | | | 6 | |
 J5 | RJ12 | Farnell | | | 1 | |
-K1,K2,K3,K4,K5,K6,K7 | KK-3 | Farnell | | | 7 | | 
+K1,K2,K3,K4,K5,K6,K7 | KK-3 | GOTRONIC | | | 7 | | 
 L1 | FERRITE 120Ohms 1206 | Farnell | | | 1 | |
 P1 | HE10-16-D | Farnell | | | 1 | |
-P2,P3,P4,P5,P6,P7 | KK-4 | Farnell | | | 6 | |
-P8 | KK-2 | Farnell | | | 1 | |
-P9 | KK-5 | Farnell | | | 1 | |
+P2,P3,P4,P5,P6,P7 | KK-4 | GOTRONIC | | | 6 | |
+P8 | Barrette secable | Farnell | | | 1 | |
+P9 | KK-5 | GOTRONIC | | | 1 | |
+P10,P11 | KK-2 | GOTRONIC | | | 2 | |
 R1,R9,R10,R13,R14 | 1k | Farnell | | | 5 | |
 R2,R3,R4,R6 | 330 | Farnell | | | 4 | |
 R5,R16,R17,R18,R19,R20,R21, R22,R23,R24,R25,R26,R27,R28,R29 | 10k 0603 | Farnell | | | 15 | |
@@ -70,6 +71,8 @@ R34,R35, R36,R37K | 1.5k 0603 | Farnell | | | 4 | |
 R38,R39 | 200k 0603 | Farnell | | | 2 | |
 R40,R41,R42,R43 | 4.7k 0603 | Farnell | | | 4 | |
 R46 | 150 0603 | Farnell | | | 4 | |
+RVAR1 | R-ADJ 4.7k | Farnell | | | 1 | |
+Q1,Q2,Q3,Q4 | BSS123 | Farnell | | | 4 | |
 U2,U3,U6 | 74LVCC3245 | Farnell | | | 3 | |
 U4,U5 | PCA9306 | Farnell | | | 2 | |
 U7 | 24C512 | Farnell | | | 1 | |
