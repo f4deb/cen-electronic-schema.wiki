@@ -56,7 +56,8 @@ P1,P3,P9,P10 | CAVALIER| Farnell |  | | 4 | |
 P6 | EMBASE MALE KK DROITE 5 VOIES | Farnell |  | | 1 | |
 Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8 | IRFIZ34NPBF | Farnell | 8649111 | 1,25 € | 8 | 10 € |
 Q11 | 2N7002 | Farnell | 2317616 | 0,0604 € | 1 | 0,0604 € |
-R3,R4,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R51,R57 | 1k5 0603 | Farnell | | | 14 | |
+R1,R2,R11,R18 | 0.068 1206 | Farnell | | | 4 | |
+R3,R4,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R50,R51,R57 | 1k5 0603 | Farnell | | | 15 | |
 R5,R6,R8,R9,R12,R13,R15,R16 | 47 0603 | Farnell | | | 8 | |
 R7,R10,R14,R17 | 220k 0603 | Farnell | | | 4 | |
 R19 | 470 0603 | Farnell | | | 1 | |
