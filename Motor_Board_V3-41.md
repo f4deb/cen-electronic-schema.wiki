@@ -3,7 +3,7 @@
 
 Cette carte a été conçue afin de pouvoir commander la vitesse et le sens de rotation de deux moteurs. De plus, elle pourra permettre d'asservir ces deux moteurs par l'intermédiaire de codeurs incrémentaux.
 Elle  aurra aussi  une eeprom afin d'y stocker les paramètres de PID ou autres.
-Elle pourra recevoir ses commandes par l'intermédiaure d'un port série ou du bus I2C en tant qu'esclave.
+Elle pourra recevoir ses commandes par l'intermédaire d'un port série ou du bus I2C en tant qu'esclave.
 
 - Les ports séries seront configurés ainsi : 
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/Rs232Config.png)
@@ -57,15 +57,15 @@ P6 | EMBASE MALE KK DROITE 5 VOIES | Farnell |  | | 1 | |
 Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8 | IRFIZ34NPBF | Farnell | 8649111 | 1,25 € | 8 | 10 € |
 Q11 | 2N7002 | Farnell | 2317616 | 0,0604 € | 1 | 0,0604 € |
 R1,R2,R11,R18 | 0.068 1206 | Farnell | | | 4 | |
-R3,R4,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R50,R51,R57 | 1k5 0603 | Farnell | | | 15 | |
+R3,R4,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R50,R51,R57,R64,R65 | 1k5 0603 | Farnell | | | 17 | |
 R5,R6,R8,R9,R12,R13,R15,R16 | 47 0603 | Farnell | | | 8 | |
 R7,R10,R14,R17 | 220k 0603 | Farnell | | | 4 | |
 R19 | 470 0603 | Farnell | | | 1 | |
-R32,R35,R36,R37,R38,R71,R72,R73,R74,R75,R76 | 10k 0603 | Farnell | | | 11 | |
-R33,R58 | 4k7 0603 | Farnell | | | 2 | |
+R32,R35,R36,R37,R38,R71,R72,R73,R74,R75,R76 | 10k 1% 0603 | Farnell | | | 11 | |
+R33,R58 | 0 0603 | Farnell | | | 2 | |
 R34,R39,R40,R41,R42,R48,R49,R56,R63 | 1k 0603 | Farnell | | | 6 | |
 R43,R68 | 200k 0603 | Farnell | | | 2 | |
-R44,R45,R64,R65,R66,R67 | 2k1 0603 | Farnell | | | 6 | |
+R44,R45,R66,R67 | 2k1 0603 | Farnell | | | 4 | |
 R46,R47,R59,R60,R61,R62 | 3k3 0603 | Farnell | 1469793 | 0,0208 € | 6 | 0,1248 € |
 R69 | 150 0603 | Farnell | | | 1 | |
 R70 | 10k 1206 | Farnell | | | 1 | |
