@@ -100,12 +100,12 @@ Contrôle visuel.
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_power-2.jpg)
 
 Verifier l'allumage des LEDs +12V, 5V et 3,3V
-Débrancher P9 
+Déconnecter P9 
 
 ### ICD3 PIC
 - Insérer la carte PIC32_64
-- Connecter le module ICD3 sur J5 
-- Brancher P9 
+- Inserer le module ICD3 sur J5 
+- Connecter P9 
 
 - On voit par transparence les leds +12V +5V et +3v3 de la carte ELECTRONICAL_MAIN_BOARD
 et la led 3v3 de la carte PIC32_64
@@ -116,9 +116,10 @@ et la led 3v3 de la carte PIC32_64
 ### AFFICHEUR
 
 - Programmer le Pic32 avec le fichier : **TEST_ELECTRONICAL_MAIN_BOARD_V1-30.HEX**
-
-- Voici le résultat sur l'afficheur
+- Connecter la nappe de l'afficheur sur P1
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_lcd.jpg)
+
+- Controler la coherence de l'affichage.
 
 
 ### RESET + RS232
