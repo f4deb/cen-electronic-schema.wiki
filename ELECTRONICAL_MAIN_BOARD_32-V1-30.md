@@ -117,6 +117,7 @@ et la led 3v3 de la carte PIC32_64
 
 - Programmer le Pic32 avec le fichier : **TEST_ELECTRONICAL_MAIN_BOARD_V1-30.HEX**
 - Connecter la nappe de l'afficheur sur P1
+
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_lcd.jpg)
 
 - Controler la coherence de l'affichage.
