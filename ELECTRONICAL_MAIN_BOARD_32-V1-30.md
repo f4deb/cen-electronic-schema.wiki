@@ -124,10 +124,6 @@ et la led 3v3 de la carte PIC32_64
 
 - Controler la coherence de l'affichage.
 
-### TEST DU GO
-- Retirer le cavalier du **GO**
-Le message **Go !** doit apparaitre sur l'afficheur
-
 ### RESET + RS232
 - Connecter le port série sur UART-2
 - Effectuer un RESET et controler l'affichage dans la console
@@ -172,8 +168,9 @@ Les Leds oranges 1 et 2 s'allumeront alternativement à chaque saisie de la comm
 ### Test du GO
 - Positionner le cavalier sur **GO** et effectuer un reset. Attender le message **Waiting start**. La led bleu est allumée.
 
-[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_wait.png)
-[](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.jpg)
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_wait.png)
+
+![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/t_go.jpg)
 - Retirer le cavalier.
 - La led bleu s'éteind et le message **Go !** s'affiche
 
