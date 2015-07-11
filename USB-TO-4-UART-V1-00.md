@@ -26,7 +26,7 @@ Cette carte sera composé:
 
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_1v1.png)
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_2v1.png)
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_2V1.png)
 
 # 6  Nomenclature
 
