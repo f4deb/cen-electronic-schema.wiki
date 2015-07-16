@@ -19,7 +19,7 @@ Cette carte doit avoir :
 - 4 Connecteurs de type KK-4C verticaux permettant de connecter d'autres cartes sur le bus I2C.
 
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Synoptique Mechanical Power Board V0-10.png)
 
 # 3  Schéma Structurel
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board.svg)
