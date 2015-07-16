@@ -22,14 +22,13 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32.svg)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/Mechanical_Power_Board/Mechanical_Power_Board.svg)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/5vto3v3-5vto3v3.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board.svg)
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-Dessus.svg)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/ELECTRONICAL_MAIN_BOARD_32-F_SilkS.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_Cu.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_SilkS.svg)
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D.png)
-![](http://f4deb.free.fr/wiki/img/electroniccal_main_board_32/3D1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D1.png)
 
 # 6  Nomenclature
 
