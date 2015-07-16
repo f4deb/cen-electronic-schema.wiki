@@ -29,6 +29,7 @@ Cette carte doit avoir :
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D2.png)
 
 # 6  Nomenclature
 
