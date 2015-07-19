@@ -36,6 +36,7 @@ Cette carte doit avoir :
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
+ | EMBASE MALE. 2.54MM. 8 VOIES | Farnell | 1756826  | 0,28 | 1 | 0,28 |
 
 
 # 7  Validation de la carte
