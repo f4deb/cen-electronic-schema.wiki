@@ -11,12 +11,13 @@ Cette carte doit avoir :
 - 1 Connecteur pour les alimentations et les moteurs de type Weidmuller 12 contacts à 90° orienté vers le bas.
 - 1 Connecteur pour les signaux de type HE10-40 orienté vers le bas.
 - 3 Connecteurs de type Weidmuller verticaux 6 contacts pouvant distribuer toutes les alimentations de la Power Board.
-- 1 Connecteur de type Weidmuller vertical 2 contacts permettant de connecter un moteur.
-- 1 Connecteur de type Weidmuller vertical 4 contacts permettant de connecter deux moteurs.
-- 1 Connecteur de type Weidmuller vertical 8 contacts permettant de connecter les deux codeurs incrementaux.
-- 1 Connecteur de type Weidmuller vertical 6 contacts permettant de connecter 6 servo-moteurs.
-- 1 Connecteur de type Weidmuller vertical 6 contacts permettant de connecter 6 IO.
-- 4 Connecteurs de type KK-4C verticaux permettant de connecter d'autres cartes sur le bus I2C.
+- 1 Connecteur de type Weidmuller 90° 2 contacts permettant de connecter un moteur.
+- 1 Connecteur de type Weidmuller 90° 4 contacts permettant de connecter deux moteurs.
+- 1 Connecteur de type KK 90° 8 contacts permettant de connecter les deux codeurs incrementaux.
+- 6 Connecteurs de type KK vertical 3 contacts permettant de connecter 6 servo-moteurs.
+- 3 Connecteurs de type KK vertical 3 contacts permettant de connecter 3 IO avec le +5V.
+- 3 Connecteurs de type KK vertical 3 contacts permettant de connecter 3 IO avec le +12V.
+- 4 Connecteurs de type KK verticaux 4 contacts permettant de connecter d'autres cartes sur le bus I2C.
 
 # 2  Schéma fonctionnel
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/Synoptique Mechanical Power Board V0-10.png)
