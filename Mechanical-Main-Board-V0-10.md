@@ -1,1 +1,38 @@
-Welcome to the cen-electronic-schema wiki!
+#1  Description de la carte Mechanical Main Board V0-10
+##1.1 Présentation
+
+Afin de ne pas avoir une grande carte, donc longue et difficile à produire, il a été décidé de diviser la Mechanical Main Board en plusieurs petites cartes.
+La deuxième de ces cartes est la Mechanical Main Board, elle est chargée de commander tout les membres méchaniques du Robot. Il est prévu de pouvoir connecter deux Mechanical Main Board sur la Mechanical Power Board.
+
+##1.2  Cahier des charges
+Cette carte doit avoir :
+- Une dimension de 180.34mm x 44.45mm.
+- 8 colonettes pour la fixation de la carte.
+- 1 Connecteur pour les alimentations et les moteurs de type Weidmuller 12 contacts à 90° orienté vers le bas.
+
+
+# 2  Schéma fonctionnel
+
+
+# 3  Schéma Structurel
+
+# 4  PCB
+
+# 5  Vues 3D
+
+
+# 6  Nomenclature
+
+LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
+
+
+
+# 7  Validation de la carte
+
+# 8  Change Logs :
+
+V0-10 : Version de base
+
+#9 PHOTOS
