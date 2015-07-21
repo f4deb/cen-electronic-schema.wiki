@@ -18,6 +18,8 @@ Cette carte doit avoir :
 - 1 Connecteur HE10 16 contacts 90° vers le haut avec 20 IO + bus I2C
 - 3 Connecteurs KK 4 contacts pour UART
 - 2 Connecteurs KK 4 contacts pour I2C maitre et esclave.
+- 1 EEPROM I2C 64 Koctets
+- 5 Connecteurs KK 3 contacts pour PWM
 
 
 
