@@ -23,14 +23,14 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/Synoptique Mechanical Power Board_V0-10.png)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board1.svg)
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_Cu.svg)
-![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_SilkS.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_Cu1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_SilkS1.svg)
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/mechanical power board/3D.png)
-![](http://f4deb.free.fr/wiki/img/mechanical power board/3D1.png)
-![](http://f4deb.free.fr/wiki/img/mechanical power board/3D2.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D10.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D11.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/3D12.png)
 
 # 6  Nomenclature
 
