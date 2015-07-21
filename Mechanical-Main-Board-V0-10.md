@@ -6,9 +6,19 @@ La deuxième de ces cartes est la Mechanical Main Board, elle est chargée de co
 
 ##1.2  Cahier des charges
 Cette carte doit avoir :
-- Une dimension de 180.34mm x 44.45mm.
-- 8 colonettes pour la fixation de la carte.
-- 1 Connecteur pour les alimentations et les moteurs de type Weidmuller 12 contacts à 90° orienté vers le bas.
+- Une dimension de 88.9mm x 88.9mm.
+- 4 colonettes pour la fixation de la carte.
+- 1 Connecteur pour les alimentations de type HE10 10 contacts à 90° orienté vers le bas.
+- 1 Connecteur pour les alimentations de type HE10 10 contacts à 90° orienté vers le haut.
+- 1 Connecteur pour les liaisons séries de type HE10 16 contacts à 90° orienté vers le bas.
+- Une connexion vers un PIC32_64.
+- 1 Connecteur RJ12 vertical pour la connexion ICD3.
+- 1 bouton reset local avec une commande externe pour le reset.
+- 4 IO avec alimentation 12V
+- 1 Connecteur HE10 16 contacts 90° vers le haut avec 20 IO + bus I2C
+- 3 Connecteurs KK 4 contacts pour UART
+- 2 Connecteurs KK 4 contacts pour I2C maitre et esclave.
+
 
 
 # 2  Schéma fonctionnel
