@@ -12,7 +12,7 @@ Cette carte doit avoir :
 - 1 Connecteur pour les alimentations de type HE10 10 contacts à 90° orienté vers le haut.
 - 1 Connecteur pour les liaisons séries de type HE10 16 contacts à 90° orienté vers le bas.
 - Une connexion vers un PIC32_64.
-- 1 Connecteur RJ12 vertical pour la connexion ICD3.
+- 1 Connecteur RJ12 90° pour la connexion ICD3.
 - 1 bouton reset local avec une commande externe pour le reset.
 - 4 IO avec alimentation 12V
 - 1 Connecteur HE10 16 contacts 90° vers le haut avec 20 IO + bus I2C
