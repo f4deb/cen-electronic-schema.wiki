@@ -19,7 +19,7 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH1.svg)
 
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/mechanical_motorn_board/PCB1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/PCB1.svg)
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/CU1.svg)
 
 # 5  Vues 3D
