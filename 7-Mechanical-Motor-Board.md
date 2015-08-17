@@ -13,19 +13,19 @@ Cette carte doit avoir :
 - 2 Connecteurs KK 4 contacts 90° vers le haut pour connecter les codeurs
 
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/FONC1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/FONC1.png)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/SCH1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH1.svg)
 
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/mechanical_motorn_board_32/PCB1.svg)
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/CU1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motorn_board/PCB1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/CU1.svg)
 
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/3D1.png)
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/3D2.png)
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board_32/3D3.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D2.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D3.png)
 
 # 6  Nomenclature
 
