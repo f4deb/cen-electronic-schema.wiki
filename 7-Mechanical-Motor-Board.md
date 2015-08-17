@@ -17,6 +17,8 @@ Cette carte doit avoir :
 
 # 3  Schéma Structurel
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH2.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH3.svg)
 
 # 4  PCB
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/PCB1.svg)
