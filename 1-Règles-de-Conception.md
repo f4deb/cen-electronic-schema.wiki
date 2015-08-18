@@ -23,6 +23,17 @@ EMBASE. 2.54MM. THT. COUDE. 10 VOIES | SAMTEC | HTSS-105-04-T-D-RA  | Farnell | 
 EMBASE. 2.54MM. THT. COUDE. 16 VOIES | SAMTEC | HTSS-108-04-T-D-RA  | Farnell | 1929305 |
 EMBASE. 2.54MM. THT. COUDE. 26 VOIES | SAMTEC | HTSS-113-04-T-D-RA   | Farnell | 1929848 |
 
+EMBASE CI HORIZ 2P | WEIDMULLER | SL 3.5/2/90G   | Farnell | 1121786 |
+EMBASE CI HORIZ 4P | WEIDMULLER | SL 3.5/4/90G   | Farnell | 1121793 |
+EMBASE CI HORIZ 6P | WEIDMULLER | SL 3.5/6/90G   | Farnell | 1121798 |
+EMBASE CI HORIZ 8P | WEIDMULLER | SL 3.5/8/90G   | Farnell | 1121801 |
+EMBASE CI HORIZ 12P | WEIDMULLER | SL 3.5/12/90G   | Farnell | 1121780  |
+EMBASE CI HORIZ 2P | WEIDMULLER | SL 3.5/2/180G   | Farnell | 1121785 |
+EMBASE CI HORIZ 4P | WEIDMULLER | SL 3.5/4/180G   | Farnell | 1121792 |
+EMBASE CI HORIZ 6P | WEIDMULLER | SL 3.5/6/180G   | Farnell | 1121797 |
+EMBASE CI HORIZ 8P | WEIDMULLER | SL 3.5/8/180G   | Farnell | 1121800 |
+EMBASE CI HORIZ 12P | WEIDMULLER | SL 3.5/12/180G   | Farnell | 1121779 |
+
 
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
