@@ -9,8 +9,6 @@ Le connecteur utilisé pour la transmission de données asynchrone est le
 ### Connecteur I2C
 Le connecteur utilisé pour la transmission de données sur le bus I2C est le 
 
-
-
 # Fixation
 
 # Composants
