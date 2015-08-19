@@ -34,6 +34,9 @@ EMBASE RJ12 6P 6C | MH CONNECTORS | MHRJJ66NFV | Farnell | 3938414 |
 Connecteur mâle droit KK-2 pts | | |Gotronic | 09815 |
 Connecteur mâle droit KK-3 pts | | |Gotronic | 09816 |
 Connecteur mâle droit KK-4 pts | | |Gotronic | 09817 |
+Connecteur mâle coudé KK-2 pts | | |Gotronic | 09805 |
+Connecteur mâle coudé KK-3 pts | | |Gotronic | 09806 |
+Connecteur mâle coudé KK-4 pts | | |Gotronic | 09807 |
 
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
