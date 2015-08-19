@@ -40,7 +40,9 @@ D1..D5 | Led Verte 0603 | 5 |
 K1..K8 | Colonette | 8 |
 K9..K20 | Connecteur mâle droit KK-3 pts | 12 |
 P1 | EMBASE CI HORIZ 12P | 1 |
-P2 | EMBASE CI HORIZ 12P | 1 |
+P2 | CONNECTEUR FEMELLE 2.54MM DROIT 40 VOIES  | 
+P3..P11,P10,P11 | Connecteur mâle droit KK-4 pts | 6 |
+P12..P14 | EMBASE CI HORIZ 12P | 1 |
 
 # 7  Validation de la carte
 
