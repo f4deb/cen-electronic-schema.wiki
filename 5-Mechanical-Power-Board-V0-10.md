@@ -41,11 +41,15 @@ K1..K8 | Colonette | 8 |
 K9..K20 | Connecteur mâle droit KK-3 pts | 12 |
 P1 | EMBASE CI HORIZ 12P | 1 |
 P2 | CONNECTEUR FEMELLE 2.54MM DROIT 40 VOIES  | 
-P3..P11,P10,P11 | Connecteur mâle droit KK-4 pts | 8 |
-P12, P13, P16 | EMBASE CI HORIZ 12P | 3 |
+P3..P6,P10,P11 | Connecteur mâle droit KK-4 pts | 6 |
+P12, P13, P16 | EMBASE CI VERT 8P | 3 |
 P15, P17 | EMBASE. 2.54MM. THT. COUDE. 16 VOIES | 2 |
 P18, P19 | EMBASE. 2.54MM. THT. COUDE. 10 VOIES | 2 |
-
+R1 | 1k 0603 | 1 |
+R2 | 820 0603 | 1 |
+R3 | 680 0603 | 1 |
+R4 | 330 0603 | 1 |
+R5 | 220 0603 | 1 |
 
 
 # 7  Validation de la carte
