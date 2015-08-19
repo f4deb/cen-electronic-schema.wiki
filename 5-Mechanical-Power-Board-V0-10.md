@@ -34,12 +34,13 @@ Cette carte doit avoir :
 
 # 6  Nomenclature
 
-LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-D1..D5 | Led Verte 0603 | Farnell | | | 5 | |
-K1..K8 | Colonette | Farnell | | | 8 | |
-K9..K20 | KK-3 | Connecteur mâle droit 3 pts | Gotronic | 09816 | 12 | |
-P1 | Colonette | Farnell | | | 8 | |
+LABEL | Valeur | QTY |
+------------ | ------------- | ------------- |
+D1..D5 | Led Verte 0603 | 5 |
+K1..K8 | Colonette | 8 |
+K9..K20 | Connecteur mâle droit KK-3 pts | 12 |
+P1 | EMBASE CI HORIZ 12P | 1 |
+P2 | EMBASE CI HORIZ 12P | 1 |
 
 # 7  Validation de la carte
 
