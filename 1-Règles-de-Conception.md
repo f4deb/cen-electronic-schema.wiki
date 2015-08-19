@@ -17,6 +17,13 @@ Le connecteur utilisé pour la transmission de données sur le bus I2C est le
 CONNECTEUR FEMELLE 2.54MM COUDE 10 VOIES | SAMTEC | SSW-105-02-T-D-RA | Farnell | 2308470 |
 CONNECTEUR FEMELLE 2.54MM COUDE 16 VOIES | SAMTEC | SSW-108-02-T-D-RA | Farnell | 2308475 |
 CONNECTEUR FEMELLE 2.54MM COUDE 26 VOIES | SAMTEC | SSW-113-01-T-D | Farnell | 1804729 |
+CONNECTEUR FEMELLE 2.54MM DROIT 40 VOIES | SAMTEC | HTSS-120-02-T-D | Farnell | 1930182 |
+Connecteur mâle droit KK-2 pts | | |Gotronic | 09815 |
+Connecteur mâle droit KK-3 pts | | |Gotronic | 09816 |
+Connecteur mâle droit KK-4 pts | | |Gotronic | 09817 |
+Connecteur mâle coudé KK-2 pts | | |Gotronic | 09805 |
+Connecteur mâle coudé KK-3 pts | | |Gotronic | 09806 |
+Connecteur mâle coudé KK-4 pts | | |Gotronic | 09807 |
 EMBASE. 2.54MM. THT. COUDE. 10 VOIES | SAMTEC | HTSS-105-04-T-D-RA  | Farnell | 1929106 |
 EMBASE. 2.54MM. THT. COUDE. 16 VOIES | SAMTEC | HTSS-108-04-T-D-RA  | Farnell | 1929305 |
 EMBASE. 2.54MM. THT. COUDE. 26 VOIES | SAMTEC | HTSS-113-04-T-D-RA   | Farnell | 1929848 |
@@ -31,12 +38,7 @@ EMBASE CI HORIZ 6P | WEIDMULLER | SL 3.5/6/180G   | Farnell | 1121797 |
 EMBASE CI HORIZ 8P | WEIDMULLER | SL 3.5/8/180G   | Farnell | 1121800 |
 EMBASE CI HORIZ 12P | WEIDMULLER | SL 3.5/12/180G   | Farnell | 1121779 |
 EMBASE RJ12 6P 6C | MH CONNECTORS | MHRJJ66NFV | Farnell | 3938414 |
-Connecteur mâle droit KK-2 pts | | |Gotronic | 09815 |
-Connecteur mâle droit KK-3 pts | | |Gotronic | 09816 |
-Connecteur mâle droit KK-4 pts | | |Gotronic | 09817 |
-Connecteur mâle coudé KK-2 pts | | |Gotronic | 09805 |
-Connecteur mâle coudé KK-3 pts | | |Gotronic | 09806 |
-Connecteur mâle coudé KK-4 pts | | |Gotronic | 09807 |
+
 
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
