@@ -31,7 +31,9 @@ EMBASE CI HORIZ 6P | WEIDMULLER | SL 3.5/6/180G   | Farnell | 1121797 |
 EMBASE CI HORIZ 8P | WEIDMULLER | SL 3.5/8/180G   | Farnell | 1121800 |
 EMBASE CI HORIZ 12P | WEIDMULLER | SL 3.5/12/180G   | Farnell | 1121779 |
 EMBASE RJ12 6P 6C | MH CONNECTORS | MHRJJ66NFV | Farnell | 3938414 |
-
+Connecteur mâle droit KK-2 pts | | |Gotronic | 09815 |
+Connecteur mâle droit KK-3 pts | | |Gotronic | 09816 |
+Connecteur mâle droit KK-4 pts | | |Gotronic | 09817 |
 
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
