@@ -43,6 +43,8 @@ P1 | EMBASE CI HORIZ 12P | 1 |
 P2 | CONNECTEUR FEMELLE 2.54MM DROIT 40 VOIES  | 
 P3..P11,P10,P11 | Connecteur mâle droit KK-4 pts | 6 |
 P12..P14 | EMBASE CI HORIZ 12P | 1 |
+P15, P17 | EMBASE CI HORIZ 12P | 1 |
+
 
 # 7  Validation de la carte
 
