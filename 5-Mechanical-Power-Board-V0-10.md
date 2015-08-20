@@ -43,11 +43,11 @@ P1 | EMBASE CI HORIZ 12P Weidmuller | 1 |
 P2 | CONNECTEUR FEMELLE 2.54MM DROIT 40 VOIES | 1 |
 P3..P6 | Connecteur mâle droit KK-4 pts | 4 |
 P10 | EMBASE CI HORIZ 2P Weidmuller | 1 |
-P11 | 
+P11 | EMBASE CI HORIZ 4P Weidmuller | 1 |
 P12, P13, P16 | EMBASE CI VERT 6P Weidmuller| 3 |
-P14 | EMBASE CI VERT 8P Weidmuller| 1 | 
-P15, P17 | EMBASE. 2.54MM. THT. COUDE. 16 VOIES | 2 |
-P18, P19 | EMBASE. 2.54MM. THT. COUDE. 10 VOIES | 2 |
+P14 | Connecteur mâle coudé KK-8 pts | 1 | 
+P15,P17 | EMBASE. 2.54MM. THT. COUDE. 16 VOIES | 1 |
+P18,P19 | EMBASE. 2.54MM. THT. COUDE. 10 VOIES | 2 |
 R1 | 1k 0603 | 1 |
 R2 | 820 0603 | 1 |
 R3 | 680 0603 | 1 |
