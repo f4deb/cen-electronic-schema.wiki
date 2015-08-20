@@ -31,9 +31,23 @@ Cette carte doit avoir :
 
 # 6  Nomenclature
 
-LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
+LABEL | Valeur | QTY |
+------------ | ------------- | ------------- |
+C2001,C2002 | 27p 0603 | 2 |
+C3001,C3002 | 10u/10V  | 2 |
+D2001..D2006 | Led Jaune | 6 |
+D3001..D3004 | B140 diode shottky | 4 |
+K1..K4 | Colonette | 4 |
+P1001 | CONNECTEUR FEMELLE 2.54MM COUDE 26 VOIES Samtec | 1 |
+P1002 | CONNECTEUR FEMELLE 2.54MM COUDE 16 VOIES Samtec | 1 |
+P1003,P1004 | EMBASE CI HORIZ 2P Weidmuller | 2 |
+P1005,P1006 | Connecteur mâle coudé KK-4 pts | 2 |
+Q3001,Q3002,Q3015,Q3016 | 2N7002 sot23 | 2 |
+Q3003,Q3004,Q3013,Q3014 | BSR14 sot23 | 2 |
+Q3005,Q3006,Q3011,Q3012 | BTS50055-1TMA | 4 |
+Q3007..Q3010 | STB80NF55L-06T4 | 4 |
+R2001..R2012 | 1.5k 0603 | 12 |
+R2013 | 10M 0603 | 1 |
 
 
 
