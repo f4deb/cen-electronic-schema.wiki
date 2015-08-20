@@ -24,6 +24,7 @@ Connecteur mâle droit KK-4 pts | | |Gotronic | 09817 |
 Connecteur mâle coudé KK-2 pts | | |Gotronic | 09805 |
 Connecteur mâle coudé KK-3 pts | | |Gotronic | 09806 |
 Connecteur mâle coudé KK-4 pts | | |Gotronic | 09807 |
+Connecteur mâle coudé KK-8 pts | | |Gotronic | 48660 |
 EMBASE. 2.54MM. THT. COUDE. 10 VOIES | SAMTEC | HTSS-105-04-T-D-RA  | Farnell | 1929106 |
 EMBASE. 2.54MM. THT. COUDE. 16 VOIES | SAMTEC | HTSS-108-04-T-D-RA  | Farnell | 1929305 |
 EMBASE. 2.54MM. THT. COUDE. 26 VOIES | SAMTEC | HTSS-113-04-T-D-RA   | Farnell | 1929848 |
