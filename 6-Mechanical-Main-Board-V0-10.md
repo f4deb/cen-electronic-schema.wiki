@@ -39,11 +39,25 @@ Cette carte doit avoir :
 
 # 6  Nomenclature
 
-LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-C1,C2,C3,C4,C5,C6,C7,C8,C10,C11 | 100n 0603 | Farnell | | | 10 | |
-
-
+LABEL | Valeur || QTY |
+------------ | ------------- | ------------- |
+C1 | 10u | 1 |
+C2,C3 | 10p 0603 | 2 |
+K1..K9 | Connecteur mâle droit KK-3 pts | 9 |
+K10..K13 | Colonette | 4
+P1 | CONNECTEUR FEMELLE 2.54MM COUDE 16 VOIES | 1 |
+P2 | EMBASE. 2.54MM. THT. COUDE. 16 VOIES | 1 |
+P3 | EMBASE. 2.54MM. THT. COUDE. 26 VOIES | 1 |
+P4 | CONNECTEUR FEMELLE 2.54MM COUDE 10 VOIES | 1 |
+P5..P9 | Connecteur mâle droit KK-4 pts | 5 |
+Q1..Q12 | 2N7002 sot23 | 12 |
+R1..R4 | 47k 0603 | 4 |
+R5..R8,R9,R11,R13,R14,R17,R19,R20,R22,R26..R28 | 10k 0603 | 14 |
+R10,R15,R21,R24,R30 | 470k 0603 | 5 |
+R12,R18,R25 | 12k 0603 | 3 |
+R16,R23,R29 | 22k 0603 | 3 |
+R31,R32,R34..R37,R39,R40 | 2.1k | 8 |
+R33,R38 | 200k 0603 | 2 |
 
 # 7  Validation de la carte
 
