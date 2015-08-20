@@ -39,7 +39,7 @@ Cette carte doit avoir :
 
 # 6  Nomenclature
 
-LABEL | Valeur || QTY |
+LABEL | Valeur | QTY |
 ------------ | ------------- | ------------- |
 C1 | 10u | 1 |
 C2,C3 | 10p 0603 | 2 |
@@ -58,6 +58,11 @@ R12,R18,R25 | 12k 0603 | 3 |
 R16,R23,R29 | 22k 0603 | 3 |
 R31,R32,R34..R37,R39,R40 | 2.1k | 8 |
 R33,R38 | 200k 0603 | 2 |
+SW1 | Switch C+ | 1 |
+U1 | PIC32_64 | 1 |
+U2 | AT24C512C | 1 |
+U3,U4 |PCA9306 | 2 |
+X1 | quartz 32.768k | 1 |
 
 # 7  Validation de la carte
 
