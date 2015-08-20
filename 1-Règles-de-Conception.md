@@ -44,6 +44,7 @@ EMBASE RJ12 6P 6C | MH CONNECTORS | MHRJJ66NFV | Farnell | 3938414 |
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
 AT24C512C-XHD-B  EEPROM SERIE 512 KBITS 1MHZ, TSSOP-8 | ATMEL | AT24C512C-XHD-B | Farnell | 1972007 |
+HCTL-2032-SC | AVAGO | HCTL-2032-SC | Radiospares | 496-5658 |
 LM5104M  DRIVER HAUTE TENSION 100V CMS | TEXAS INSTRUMENTS | LM5104M | Farnell | 8181390 |
 M74VHC1GT02DTT1G | ON SEMICONDUCTOR  |  M74VHC1GT02DTT1G | Farnell | 1697463 |
 MC74HC02ADG | ON SEMICONDUCTOR  |  MC74HC02ADG | Farnell | 9666893 |
