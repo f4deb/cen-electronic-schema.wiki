@@ -39,7 +39,7 @@ EMBASE CI VERT 6P | WEIDMULLER | SL 3.5/6/180G   | Farnell | 1121797 |
 EMBASE CI VERT 8P | WEIDMULLER | SL 3.5/8/180G   | Farnell | 1121800 |
 EMBASE CI VERT 12P | WEIDMULLER | SL 3.5/12/180G   | Farnell | 1121779 |
 EMBASE RJ12 6P 6C | MH CONNECTORS | MHRJJ66NFV | Farnell | 3938414 |
-
+FICHE MALE DROITE 16 BROCHES WRBHD | WURTH ELEKTRONIK  | 61201621621  | Farnell | 1642020 |
 
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
