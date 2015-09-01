@@ -14,6 +14,8 @@ Le connecteur utilisé pour la transmission de données sur le bus I2C est le
 # Composants
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
 ---------------------------------------- | --------- | ------------- | --------- | --------- |
+Board-To-Board Connector, Série TSM, Montage CMS, Embase, 16  SAMTEC | 	TSM-108-04-T-DV-TR | Farnell | 2418634 |
+Board-To-Board Connector, Série TSM, Montage CMS, Embase, 26  SAMTEC | 	TSM-113-04-T-DV-TR | Farnell | 	2417193 |
 CONNECTEUR FEMELLE 2.54MM COUDE 10 VOIES | SAMTEC | SSW-105-02-T-D-RA | Farnell | 2308470 |
 CONNECTEUR FEMELLE 2.54MM COUDE 16 VOIES | SAMTEC | SSW-108-02-T-D-RA | Farnell | 2308475 |
 CONNECTEUR FEMELLE 2.54MM COUDE 26 VOIES | SAMTEC | SSW-113-01-T-D | Farnell | 1804729 |
