@@ -27,7 +27,7 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/FONC1.png)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/SCH1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/SCH2.svg)
 
 # 4  PCB
 ![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/PCB1.svg)
