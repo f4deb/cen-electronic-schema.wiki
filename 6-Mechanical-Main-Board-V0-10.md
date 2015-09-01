@@ -30,8 +30,8 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/SCH2.svg)
 
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/PCB1.svg)
-![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/CU1.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/PCB2.svg)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/CU2.svg)
 
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D4.png)
