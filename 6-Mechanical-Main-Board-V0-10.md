@@ -34,8 +34,9 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/CU2.svg)
 
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D4.png)
-![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D5.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D6.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D7.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_main_board_32/3D8.png)
 
 # 6  Nomenclature
 
