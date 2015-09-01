@@ -51,6 +51,8 @@ P2 | EMBASE. 2.54MM. THT. COUDE. 16 VOIES | 1 |
 P3 | EMBASE. 2.54MM. THT. COUDE. 26 VOIES | 1 |
 P4 | CONNECTEUR FEMELLE 2.54MM COUDE 10 VOIES | 1 |
 P5..P9 | Connecteur mâle droit KK-4 pts | 5 |
+P1001 | Board-To-Board Connector, Série TSM, Montage CMS, Embase, 16 | 1 |
+P1002 | Board-To-Board Connector, Série TSM, Montage CMS, Embase, 26 | 1 |
 Q1..Q12 | 2N7002 sot23 | 12 |
 R1..R4 | 47k 0603 | 4 |
 R5..R8,R9,R11,R13,R14,R17,R19,R20,R22,R26..R28 | 10k 0603 | 14 |
