@@ -13,7 +13,7 @@ Cette carte doit avoir :
 - 2 Connecteurs KK 4 contacts 90° vers le haut pour connecter les codeurs
 
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/FONC1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/FONC2.png)
 
 # 3  Schéma Structurel
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/SCH1.svg)
