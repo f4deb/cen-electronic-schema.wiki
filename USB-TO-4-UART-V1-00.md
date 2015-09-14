@@ -42,7 +42,7 @@ P2,P3,P4,P5 | NSK254-4C | Gotronic | 48712 | 0,12 | 4 | 2,40 |
 R1,R2,R3 | 10k 0603 | Farnell | | | 3 | |
 R4 | 2.2k 0603 | Farnell | | | 1 | |
 R5 | 12k 0603 | Farnell | | | 1 | |
-R6,R9,R9,R10,R11 | 1k 0603 | Farnell | | | 5 | |
+R6,R8,R9,R10,R11 | 1k 0603 | Farnell | | | 5 | |
 R7 | 470 0603 | Farnell | | | 1 | |
 U1 | 93C46 | Farnell | | | 1 | |
 U2 | LM1117 | Farnell | | | 1 | |
