@@ -61,4 +61,8 @@ R5 | 220 0603 | 1 |
 
 V0-10 : Version de base
 
+->V1-00 
+Alimentation sur P1 GND,+3.3V,+5VD,+5V,+12V,+BATT inversées.
+            
+
 #9 PHOTOS
