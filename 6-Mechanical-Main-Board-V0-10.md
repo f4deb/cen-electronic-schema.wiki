@@ -69,6 +69,19 @@ U3,U4 |PCA9306 | 2 |
 X1 | quartz 32.768k | 1 |
 
 # 7  Validation de la carte
+### 1 Test Alimentations
+* Ne pas connecter le module PIC32_64.
+* Connecter la carte Mechanical_Main_Board_CPU1 sur la Mechanical_Power_Board.
+* Mettre sous tension et vérifier les alimentions à l'aide d'un voltmètre.
+
+### 2 Test ICD3
+* Inserer le module PIC32_64.
+* Connecter l'ICD3 et programmer le PIC
+
+### 3 Test Reset + UART
+* Connecter chaque UART sur la carte USB_TO_4AURT
+* Vérifier que le port UART-2 répond à la commande "SN" par "aSN"
+
 
 # 8  Change Logs :
 
