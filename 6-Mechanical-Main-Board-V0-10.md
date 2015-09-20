@@ -81,6 +81,13 @@ X1 | quartz 32.768k | 1 |
 ### 3 Test Reset + UART
 * Connecter chaque UART sur la carte USB_TO_4AURT
 * Vérifier que le port UART-2 répond à la commande "SN" par "aSN"
+* Vérifier que le port UART-5 répond à la commande "SN" par "aSN"
+* Vérifier que le port UART-6 répond à la commande "SN" par "aSN"
+
+### 4 Test I2C-4
+* Entrer la commande "Er0000"
+* Modifier la valieur lue avec la commande "Ew0000-44"
+* Vérifier avec la commande "Er0000" que l'adresse 0x0000 à bien été modifier
 
 
 # 8  Change Logs :
