@@ -89,6 +89,12 @@ X1 | quartz 32.768k | 1 |
 * Modifier la valieur lue avec la commande "Ew0000-44"
 * Vérifier avec la commande "Er0000" que l'adresse 0x0000 à bien été modifier
 
+### 5 Test PWM
+* Entrer la commande "sw01-FF-0700"
+* Entrer la commande "sw01-FF-0800"
+* Vérifier le changemant de position du servo 1
+
+Effecuer la même chose en changeant "sw02-FF-0700" ...
 
 # 8  Change Logs :
 
