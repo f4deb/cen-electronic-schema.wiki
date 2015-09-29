@@ -9,6 +9,12 @@ Le connecteur utilisé pour la transmission de données asynchrone est le
 ### Connecteur I2C
 Le connecteur utilisé pour la transmission de données sur le bus I2C est le 
 
+# Led
+Courant pour led Verte : 3.3V -> 2.1mA    Résistance : 680Ohms
+Courant pour led Verte : 5V -> 2.15mA     Résistance : 1500Ohms
+Courant pour led Verte : 12V -> 2.15mA    Résistance : 4700Ohms
+Courant pour led Verte : BATT             Résistance : 4700Ohms
+
 # Fixation
 
 # Composants
