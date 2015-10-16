@@ -31,7 +31,7 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D10.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/2D10.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D11.png)
-![](http://f4deb.free.fr/wiki/img/mechanical power board/2D10.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/2D11.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D12.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/2D12.png)
 
