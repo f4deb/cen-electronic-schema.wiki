@@ -26,8 +26,9 @@ Cette carte sera composé:
 
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_1.png)
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_3.png)
 ![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_2.png)
-
+![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_4.png)
 # 6  Nomenclature
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
@@ -76,5 +77,3 @@ V1-00 :
 
 V1-10 :
 - Rxd1 à 4 pull up à 47k
-
-#9 PHOTOS
