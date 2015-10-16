@@ -29,8 +29,11 @@ Cette carte doit avoir :
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/Mechanical_Power_Board-F_SilkS1.svg)
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D10.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/2D10.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D11.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/2D10.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical power board/3D12.png)
+![](http://f4deb.free.fr/wiki/img/mechanical power board/2D12.png)
 
 # 6  Nomenclature
 
@@ -63,6 +66,4 @@ V0-10 : Version de base
 
 ->V1-00 
 Alimentation sur P1 GND,+3.3V,+5VD,+5V,+12V,+BATT inversées.
-            
 
-#9 PHOTOS
