@@ -68,3 +68,4 @@ X2001 | 12 mhz Quartz | 1 |
 V0-10 : Version de base
 
 #9 PHOTOS
+![](/media/f4deb/raspy/DCIM/107_1610)
