@@ -102,5 +102,3 @@ Effecuer la même chose en changeant "sw02-FF-0700" ...
 # 8  Change Logs :
 
 V0-10 : Version de base
-
-#9 PHOTOS
