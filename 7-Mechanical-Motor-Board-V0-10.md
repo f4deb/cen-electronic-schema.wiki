@@ -26,8 +26,11 @@ Cette carte doit avoir :
 
 # 5  Vues 3D
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D1.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/2D1.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D2.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/2D2.png)
 ![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/3D3.png)
+![](http://f4deb.free.fr/wiki/img/mechanical_motor_board/2D3.png)
 
 # 6  Nomenclature
 
