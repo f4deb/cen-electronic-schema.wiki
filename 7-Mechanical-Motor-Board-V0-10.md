@@ -66,5 +66,3 @@ X2001 | 12 mhz Quartz | 1 |
 # 8  Change Logs :
 
 V0-10 : Version de base
-
-#9 PHOTOS
