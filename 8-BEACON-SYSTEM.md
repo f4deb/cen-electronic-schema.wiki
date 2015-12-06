@@ -2,4 +2,4 @@
 
 ### Schéma Fonctionnel du système
 
-![](http://f4deb.free.fr/wiki/img/Beacon_System/Beacon_System.png)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/Schema%20Fonctionnel.png)
