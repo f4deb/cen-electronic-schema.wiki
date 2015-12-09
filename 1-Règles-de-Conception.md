@@ -15,7 +15,15 @@ Le connecteur utilisé pour la transmission de données sur le bus I2C est le
 - Courant pour led Verte : 12V -> 2.15mA    Résistance : 4700Ohms
 - Courant pour led Verte : BATT             Résistance : 4700Ohms
 
-# Fixation
+# Pont Diviseur Laser
+- Courant pour led Verte : 12V Résistance : 210Ohms - 2100oms
+
+# Adaptation UART
+
+3.3V <-> 5V   
+RX 12k-22k TX
+
+TX 4.7k RX    
 
 # Composants
  Désignation | Fabricant | Ref Fabricant| Fournisseur | Code commande |
