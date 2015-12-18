@@ -14,6 +14,9 @@ Cette carte doit avoir :
 
 
 # 5  Vues 3D
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/3D82.png)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/3D83.png)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/3D81.png)
 
 
 # 6  Nomenclature
