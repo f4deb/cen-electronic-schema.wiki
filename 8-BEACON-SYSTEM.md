@@ -1,8 +1,9 @@
 #1  Description de la carte Beacon_Main_Board V0-10
 ##1.1 Présentation
+La carte Beacon_Main_Board est une carte permettant la liaison entre les balises et le robot
 
 ##1.2  Cahier des charges
-Cette carte doit avoir :
+Cette carte doit avoir : 
 
 # 2  Schéma fonctionnel
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/Schema%20Fonctionnel.png)
@@ -23,7 +24,14 @@ Cette carte doit avoir :
 
 LABEL | Valeur | QTY |
 ------------ | ------------- | ------------- |
-C1 | 10u | 1 |
+C2001,C2003,C2004,C2005,C2006 | 100n 0603 | 5 |
+C3001,C3002,C3003,C3004,C3006 | 100n 0603 | 5 |
+C2002,C2007,C3005,C3007 | 10U/10V | 4 |
+C3008,C3009 | 22p 0603 | 2 |
+D1001,D1005 | LED Bleu 0603 | 2 |
+D1002,D1006 | LED Rouge 0603 | 2 |
+D1003,D1007,D3001,D3002,D3003,D3004 | LED Jaune  0603 | 6 |
+
 
 
 # 7  Validation de la carte
