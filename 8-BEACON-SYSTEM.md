@@ -31,8 +31,7 @@ C3008,C3009 | 22p 0603 | 2 |
 D1001,D1005 | LED Bleu 0603 | 2 |
 D1002,D1006 | LED Rouge 0603 | 2 |
 D1003,D1007,D3001,D3002,D3003,D3004 | LED Jaune  0603 | 6 |
-
-
+D1004,D1008,D1009,D1010 | LED Vert 0603 | 4 |
 
 # 7  Validation de la carte
 ### 1 Test Alimentations
