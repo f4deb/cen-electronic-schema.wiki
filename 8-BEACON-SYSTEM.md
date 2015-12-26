@@ -9,6 +9,7 @@ Cette carte doit avoir :
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/Schema%20Fonctionnel.png)
 
 # 3  Schéma Structurel
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/PIC32_64-PIC32MX795F512H.svg
 
 
 # 4  PCB
