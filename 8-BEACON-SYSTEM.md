@@ -9,6 +9,7 @@ Cette carte doit avoir :
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/IOIO-IOIO.svg)
 
 # 3  Schéma Structurel
+![](http://f4deb.free.fr/wiki/img/Beacon_Main_Board/PIC32_64-PIC32MX795F512H.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/PIC32_64-PIC32MX795F512H.svg)
 
 
