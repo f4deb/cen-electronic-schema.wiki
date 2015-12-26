@@ -9,9 +9,9 @@ Cette carte doit avoir :
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/IOIO-IOIO.svg)
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/Beacon_System/BEACON_MAIN_BOARD V0-10.svg)
-![](http://f4deb.free.fr/wiki/img/Beacon_System/IOIO-IOIO.svg)
-![](http://f4deb.free.fr/wiki/img/Beacon_System/PIC32_64-PIC32MX795F512H.svg)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH0.png)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH1.png)
 
 # 4  PCB
 
