@@ -6,7 +6,7 @@ La carte Beacon_Main_Board est une carte permettant la liaison entre les balises
 Cette carte doit avoir : 
 
 # 2  Schéma fonctionnel
-![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/IOIO-IOIO.svg)
+![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/Schema Fonctionnel.png)
 
 # 3  Schéma Structurel
 ![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH0.png)
