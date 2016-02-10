@@ -32,7 +32,6 @@ LABEL | Valeur | QTY |
 J1001,J1002,J1003,J1004,J1005,J1006,J1007,J1008 | RJ12 | 8 |
 
 # 7  Validation de la carte
-### 1 Test Alimentations
 
 # 8  Change Logs :
 
