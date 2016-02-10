@@ -15,6 +15,8 @@ Cette carte doit avoir :
 ![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/SCH1.png)
 
 # 4  PCB
+![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/PCB1.svg)
+![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/PCB2.svg)
 
 
 # 5  Vues 3D
