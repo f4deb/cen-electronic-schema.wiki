@@ -12,9 +12,7 @@ Cette carte doit avoir :
 ![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/ICD_board%20synoptique.png)
 
 # 3  Schéma Structurel
-![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/SCH0.png)
-![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH2.png)
-![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/SCH1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/SCH1.png)
 
 # 4  PCB
 
