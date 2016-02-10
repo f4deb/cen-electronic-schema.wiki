@@ -9,7 +9,7 @@ Cette carte doit avoir :
 - 4 trous de fixation
 
 # 2  Schéma fonctionnel
-![](https://github.com/f4deb/wiki-img/blob/master/Beacon_Main_Board/Schema Fonctionnel.png)
+![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/ICD_board%20synoptique.png)
 
 # 3  Schéma Structurel
 ![](https://github.com/f4deb/wiki-img/blob/master/ICD_Board/SCH0.png)
