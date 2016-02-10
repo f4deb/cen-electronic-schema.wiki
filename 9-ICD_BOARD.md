@@ -29,7 +29,7 @@ Cette carte doit avoir :
 
 LABEL | Valeur | QTY |
 ------------ | ------------- | ------------- |
-C2001,C2003,C2004,C2005,C2006 | 100n 0603 | 5 |
+J1001,J1002,J1003,J1004,J1005,J1006,J1007,J1008 | RJ12 | 8 |
 
 # 7  Validation de la carte
 ### 1 Test Alimentations
