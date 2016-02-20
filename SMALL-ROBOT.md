@@ -1,0 +1,1 @@
+All details  on the electronical cards for the small robot
