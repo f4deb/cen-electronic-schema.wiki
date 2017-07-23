@@ -1,8 +1,8 @@
-#1  Description de la carte ICD_BOARD V0-10
-##1.1 Présentation
+# 1  Description de la carte ICD_BOARD V0-10
+## 1.1 Présentation
 La carte ICD_Board est une carte permettant de connecter l'ICD3 sur une carte à programmer.Elle permettra une connexion permanente à l'interieur du Robot.
 
-##1.2  Cahier des charges
+## 1.2  Cahier des charges
 Cette carte doit avoir : 
 - 4 connecteurs RJ12 en entrée
 - 4 connecteurs RJ12 en sortie
