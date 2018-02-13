@@ -8,12 +8,12 @@ Installer Kidad, ainsi que Wing3D (à la fin de l'installation, celui-ci le prop
 Charger le repos :
 https://github.com/f4deb/git-f4deb-cen-electronic-library.git
 
-dans :
+Charger le contenu du répertoire "wings" dans :
 
 Si c'est une version 32 bits:
-C:\Program Files (x86)\KiCad\share\kicad\modules\packages3d\git-f4deb-cen-electronic-library
+C:\Program Files (x86)\KiCad\share\kicad\modules\packages3d
 Si c'est une version 64 bits:
-C:\Program Files\KiCad\share\kicad\modules\packages3d\git-f4deb-cen-electronic-library
+C:\Program Files\KiCad\share\kicad\modules\packages3d
 
 ##Visu 3D
 ###Chargement du projet
