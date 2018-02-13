@@ -1,4 +1,4 @@
-##Installation de Kicad
+## Installation de Kicad
 
 http://kicad-pcb.org/download/windows/
 
@@ -15,12 +15,12 @@ C:\Program Files (x86)\KiCad\share\kicad\modules\packages3d
 Si c'est une version 64 bits:
 C:\Program Files\KiCad\share\kicad\modules\packages3d
 
-##Visu 3D
-###Chargement du projet
+## Visu 3D
+### Chargement du projet
 Lancer Kicad ->Fichier ->Ouvrir Projet      (Selectionner le projet *.pro)
 
-###Chargement du PCB
+### Chargement du PCB
 Ouvrir le fichier *.kicad_pcb (disponible dans la partie gauche)
 
-###3D
+### 3D
 Une fois le module de PCB ouvert, Menu ->Affichage ->3D Visualisateur
