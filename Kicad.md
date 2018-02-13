@@ -11,7 +11,8 @@ https://github.com/f4deb/git-f4deb-cen-electronic-library.git
 Charger le contenu du répertoire "wings" dans :
 
 Si c'est une version 32 bits:
-C:\Program Files (x86)\KiCad\share\kicad\modules\packages3d
+C:\Program Files (x86)\KiCad\share\kicad\modules\packages3d.
+
 Si c'est une version 64 bits:
 C:\Program Files\KiCad\share\kicad\modules\packages3d
 
