@@ -21,3 +21,8 @@
 ![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD3.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD4.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD5.png)
+
+## Schéma de connexion
+
+![](https://github.com/f4deb/wiki-img/blob/master/LCD/LCD%20PIN.png)
+![](https://github.com/f4deb/wiki-img/blob/master/LCD/LCD-2004.png)
