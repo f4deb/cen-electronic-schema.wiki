@@ -1,14 +1,23 @@
-### AFFICHEUR
+# Afficheur LCD
 
-![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/1-40/LCD.png)
-- Connecter la nappe de l'afficheur sur P1
-- Programmer le Pic32 avec le fichier : [ELECTRONICAL_MAIN_BOARD_TEST-140.HEX](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/1-40/ELECTRONICAL_MAIN_BOARD_TEST-140.HEX)
-- Contrôler la cohérence de l'affichage.
+## Définition :
+* Fabriquant : Powertip
+* Ref Fabriquant : PC2004LRU-AWB-H-Q 
+* Ref Farnell : 1671508
+* PC2004LRU-AWB-H-Q - LCD alphanumérique, 20 x 4, Noir sur jaune / vert, 5V, Parallèle, Anglais / Japonais, Transflectif
 
-![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/1-40/TEST_LCD_RETRO.png)
+## Fabrication du câble de connexion
 
-Connection de l'afficheur : 
-![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/lcd1.png)
-![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/lcd2.png)
+* Nappe 16 conducteurs 28AWG
+* Longueur de la nappe : 16cm
+* gaine thermo 1.6mm 
+* Connecteur carte-à-carte, 2.54 mm 16 contacts
+* Connecteur HE10 femelle 16 contacts
 
+1.  Souder le Connecteur carte-à-carte sur l'afficheur.
+2.  Souder la nappe sur le Connecteur carte-à-carte en isolant chaque contact avec de la gaine.
+3.  Sertir le connecteur HE10 femelle 16 contacts
 
+![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD3.png)
+![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD4.png)
+![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/LCD5.png)
