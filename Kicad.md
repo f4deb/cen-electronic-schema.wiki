@@ -1,4 +1,4 @@
-## Installation de Kicad
+# Installation de Kicad
 
 http://kicad-pcb.org/download/windows/
 
@@ -25,3 +25,44 @@ Ouvrir le fichier *.kicad_pcb (disponible dans la partie gauche)
 
 ### 3D
 Une fois le module de PCB ouvert, Menu ->Affichage ->3D Visualisateur
+
+# CREATION DES GERBERS POUR FABRICATION
+
+## 1 Choix du projet
+Lancer kicad
+
+→Fichier
+→ouvrir projet
+→ sélectionner le projet PIC32_64.pro
+→Sélectionner PIC32_64.kicad_pcb
+
+## 2 Ouvrir le PCB
+→Sélectionner PIC32_64.kicad_pcb
+
+## 3 Créer les fichiers de fabrication
+→Fichiers
+→Tracer
+
+## 4 Paramètres
+Selectionner :
+-TOP
+-BOTTOM
+-B.SILKS
+-F.SILKS
+-B.MASK
+-F.MASK
+-EDGE.CUTS
+
+→Tracer
+→Créer Fichier de perçage
+
+## Paramètre de perçage
+
+Selectionner :
+
+Millimètre
+Format décimal
+Gerber
+Absolu
+→Fichier de perçage
+→Plan de perçage 
