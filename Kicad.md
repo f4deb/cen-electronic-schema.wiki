@@ -45,37 +45,37 @@ Lancer kicad
 
 ## 4 Paramètres
 Selectionner :
--TOP
--BOTTOM
--B.SILKS
--F.SILKS
--B.MASK
--F.MASK
--EDGE.CUTS
+* TOP
+* BOTTOM
+* B.SILKS
+* F.SILKS
+* B.MASK
+* F.MASK
+* EDGE.CUTS
 
-→Tracer
-→Créer Fichier de perçage
+* →Tracer
+* →Créer Fichier de perçage
 
 ## Paramètre de perçage
 
 Selectionner :
 
-Millimètre
-Format décimal
-Gerber
-Absolu
+* Millimètre
+* Format décimal
+* Gerber
+* Absolu
 
 →Fichier de perçage
 →Plan de perçage 
 
 ## 5 Liste des fichiers créés
 
-PIC32_64-B.Mask.gbs
-PIC32_64-B.SilkS.gbo
-PIC32_64-Dessous.gbl
-PIC32_64-Dessus.gtl
-PIC32_64-F.Mask.gts
-PIC32_64-F.SilkS.gto
-PIC32_64-Edge.Cuts.gm1
-PIC32_64.drl
-PIC32_64-drl_map.gbr
+* PIC32_64-B.Mask.gbs
+* PIC32_64-B.SilkS.gbo
+* PIC32_64-Dessous.gbl
+* PIC32_64-Dessus.gtl
+* PIC32_64-F.Mask.gts
+* PIC32_64-F.SilkS.gto
+* PIC32_64-Edge.Cuts.gm1
+* PIC32_64.drl
+* PIC32_64-drl_map.gbr
