@@ -80,3 +80,5 @@ Selectionner :
 * PIC32_64-Edge.Cuts.gm1
 * PIC32_64.drl
 * PIC32_64-drl_map.gbr
+
+Créer un fichier zip avec les 9 fichiers pour envoie au fabricant
