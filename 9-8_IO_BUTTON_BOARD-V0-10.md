@@ -36,6 +36,7 @@ Reverse ON -> entrée type PNP
 
 
 # 3  Schéma Structurel
+![](https://github.com/f4deb/wiki-img/blob/master/8_io_button_board/v0-10/IO_BUTTON_BOARD.svg)
 
 
 # 4  PCB
