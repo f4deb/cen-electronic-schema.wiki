@@ -27,23 +27,22 @@ Configuration du SWITCH :
 4 -> Reverse
 5 -> Output
 
+Reverse OFF -> entrée type NPN
+Reverse ON -> entrée type PNP
+
 
  
 # 2  Schéma fonctionnel
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART.png)
+
 
 # 3  Schéma Structurel
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD.svg)
+
 
 # 4  PCB
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD-F_Cu.svg)
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_BOARD-B_SilkS.svg)
+
 
 # 5  Vues 3D
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_1.png)
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_3.png)
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_2.png)
-![](http://f4deb.free.fr/wiki/img/USB_TO_4UART/USB_TO_4UART_4.png)
+
 # 6  Nomenclature
 
 LABEL | Valeur | Fournisseur | Code commande| PUnit | QTY | Prix |
@@ -63,10 +62,7 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
 
 
 # 8 Connections :
-
-![Connectique](https://github.com/f4deb/wiki-img/blob/master/USB_TO_4UART/USB_TO_4UART_5.png)
-
-![connection](https://github.com/f4deb/wiki-img/blob/master/8_io_button_board/v0-10/photo1.jpg)
+![](https://github.com/f4deb/wiki-img/blob/master/8_io_button_board/v0-10/photo1.jpg)
 
 # 9  Change Logs :
 
