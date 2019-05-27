@@ -66,7 +66,7 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
 
 ![Connectique](https://github.com/f4deb/wiki-img/blob/master/USB_TO_4UART/USB_TO_4UART_5.png)
 
-![connection](https://github.com/f4deb/wiki-img/blob/master/8_io_button_board/v0-10/photo1.jpg
+![connection](https://github.com/f4deb/wiki-img/blob/master/8_io_button_board/v0-10/photo1.jpg)
 
 # 9  Change Logs :
 
