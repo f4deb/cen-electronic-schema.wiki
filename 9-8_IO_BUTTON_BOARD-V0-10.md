@@ -55,11 +55,7 @@ X1 | 12Mhz HC49V | Farnell | | | 1 | |
 
 - Contrôler la présence de court-circuit sur les alimentations 5V.
 - Connecter l'I2C et vérifier l'allumage de la led verte D1.
-- Contrôler l'appartion de 4 ports série suplémentaires.
-- Relier les ports séries 1 et 2.
-- A l'aide de deux terminaux, échanger des caractères.
-- Relier les ports séries 3 et 4.
-- A l'aide de deux terminaux, échanger des caractères.
+- Appuyer sur chaque switch. La led verte associée doit s'allumer en meme temps
 
 
 # 8 Connections :
