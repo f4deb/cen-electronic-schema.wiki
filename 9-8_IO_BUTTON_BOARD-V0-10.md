@@ -30,7 +30,13 @@ Configuration du SWITCH :
 Reverse OFF -> entrée type NPN
 Reverse ON -> entrée type PNP
 
+Adressage : ON = 0
+            OFF = 1
+A0 = SW1
+A1 = SW2
+A2 = SW3
 
+Ex : adresse 3 ->SW1 = OFF / A1 = OFF / A2 = ON
  
 # 2  Schéma fonctionnel
 
