@@ -11,10 +11,12 @@ Cette carte doit :
 - Avoir 1 Connecteur type kk pour la liaison I2C
 - Avoir une led verte comme témoin d'alimentation
 
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_BUFFER/V0-10/buffer_i2c_3.png)
+
 
 
 # 2  Schéma fonctionnel
-
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_BUFFER/V0-10/buffer_i2c_2.png)
 
 
 # 3  Schéma Structurel
