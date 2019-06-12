@@ -1,26 +1,15 @@
- # 1  Description de la carte Electronical Main Board V1-50
+ # 1  Description de la carte BUFFER_I2C_BOARD V0.10
+
 ## 1.1 Présentation
 
-Cette carte a été conçue dans le but de pouvoir contrôler un système électronique. Il est indispensable que cette carte puisse contrôler différents périphériques avec des temps de réactions très cours et maîtrisables.
+Cette a été conçu afin de renforcer le bus I2C. Elle permet de supprimer les parasites sur les câbles de liaison I2C.
 
 ## 1.2  Cahier des charges
 Cette carte doit :
-- Définir une config sur 14 bits
-- Être fixer sur 6 colonnettes
-- Commander un afficheur à texte avec un contrôleur de type T6963, SPLC780D, ST7066 ou compatible. 
-- Pouvoir allumer ou éteindre le retro-éclairage de l'afficheur pour limiter la consommation de l'afficheur.
-- Disposer de 2 Bus I2C
-- Disposer de  4 ports RS232
-- Disposer d'un capteur à effet Hall
-- Commander 3 ports PWM
-- Commander 4 ports entrées convertisseur ANA/NUM
-- Commander 2 LEDs
-- 1 connecteur ICD3
-- 1 bouton poussoir RESET
-- Disposer d'une EEPROM
-- Disposer d'un capteur de température L75A
-- Disposer d'une horloge RTC sauvegardée PCF8563
-- Disposer d'une entrée de mesure de fréquence
+- Être fixer sur 2 colonnettes
+- Avoir 1 Connecteur type kk pour la liaison I2C
+- Avoir 1 Connecteur type kk pour la liaison I2C
+- Avoir une led verte comme témoin d'alimentation
 
 ![](https://github.com/f4deb/wiki-img/blob/master/electroniccal_main_board_32/1-40/mainboard1.png)
 
