@@ -20,7 +20,7 @@ Cette carte doit :
 
 
 # 3  Schéma Structurel
-
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_BUFFER/V0-10/buffer_i2c_4.png)
 # 4  PCB
 
 # 5  Vues 3D
