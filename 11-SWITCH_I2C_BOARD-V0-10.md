@@ -16,10 +16,10 @@ Cette carte doit :
 
 
 # 2  Schéma fonctionnel
-![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/buffer_i2c_4.png)
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/switch_i2c_0.png)
 
 # 3  Schéma Structurel
-
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/switch_i2c_1.png)
 # 4  PCB
 
 # 5  Vues 3D
