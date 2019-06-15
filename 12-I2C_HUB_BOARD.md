@@ -1,4 +1,4 @@
-# 1  Description de la carte HUB_I2C_BOARD V0.10
+# 1  Description de la carte I2C_HUB_BOARD V0.20
 
 ## 1.1 Présentation
 TCA9544A Low Voltage 4-Channel I2C and SMBus Multiplexer With Interrupt Logic
