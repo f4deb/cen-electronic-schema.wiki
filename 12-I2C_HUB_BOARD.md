@@ -11,6 +11,7 @@ Cette carte doit :
 - Avoir 1 Connecteur type kk pour la liaison I2C Master
 - Avoir 4 Connecteurs type kk pour la liaison I2C Slave
 - Avoir une led verte comme témoin d'alimentation
+- Possibilité de désactiver la Led de visu d'alim
 - Réglage de l'adresse à travers des switchs
 
 
