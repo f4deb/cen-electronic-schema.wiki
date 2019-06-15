@@ -10,7 +10,6 @@ Cette carte doit :
 - Avoir 1 Connecteur type kk pour la liaison I2C
 - Avoir 1 Connecteur type kk pour la liaison I2C
 - Avoir une led verte comme témoin d'alimentation
-- Réglage de l'adresse à travers des switchs
 
 ![](https://github.com/f4deb/wiki-img/blob/master/I2C_BUFFER/V0-10/buffer_i2c_3.png)
 
