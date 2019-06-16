@@ -13,6 +13,7 @@ Cette carte doit :
 - Avoir une led verte comme témoin d'alimentation
 - Possibilité de désactiver la Led de visu d'alim
 - Réglage de l'adresse à travers des switchs
+- INT Câblé sur le PCB pour permettre d'ajouter la fonction
 
 
 
