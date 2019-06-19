@@ -13,7 +13,7 @@ Cette carte doit :
 - Réglage de l'adresse à travers des ponts de soudure
 
 # 2  Schéma fonctionnel
-
+![](https://github.com/f4deb/wiki-img/blob/master/SWITCH_CODER_HEXA_BOARD/V0-10/fonctionnel.png)
 
 # 3  Schéma Structurel
 ![](https://github.com/f4deb/wiki-img/blob/master/SWITCH_CODER_HEXA_BOARD/V0-10/SWITCH_CODER_HEXA_BOARD.png)
