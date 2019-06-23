@@ -14,7 +14,7 @@ Cette carte doit :
 
 
 # 2  Schéma fonctionnel
-
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_COLOR/V0-10/COLOR0.png)
 
 # 3  Schéma Structurel
 ![](https://github.com/f4deb/wiki-img/blob/master/I2C_COLOR/V0-10/COLOR1.png)
