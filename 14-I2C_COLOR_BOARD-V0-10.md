@@ -1,0 +1,40 @@
+# 1  Description de la carte I2C_COLOR_BAORD V0.10
+
+## 1.1 Présentation
+
+Cette a été conçu afin de visualiser facilement la couleur selectionnée pour le match.
+
+## 1.2  Cahier des charges
+Cette carte doit :
+- Le coeur est un PCA9685
+- Être fixer sur 2 colonnettes
+- Avoir 1 Connecteur type kk pour la liaison I2C Master
+- Réglage de l'adresse à travers des switchs
+
+
+
+# 2  Schéma fonctionnel
+
+
+# 3  Schéma Structurel
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_COLOR/V0-10/COLOR1.png)
+# 4  PCB
+
+# 5  Vues 3D
+
+
+# 6  Nomenclature
+
+LABEL | Valeur | QTY |
+------------ | ------------- | --------------|
+
+
+# 7 PHOTOS
+
+# 8  Validation de la carte
+
+Liste des tests : 
+
+# 9  Change Logs :
+
+V0-10 : Version de base
