@@ -78,6 +78,18 @@ J311 |	KK-4C-MALE-DROIT 	|KK-254| 	11111004
 
 Liste des tests : 
 
+Vérification LED Verte Power
+Test I2C0
+Test I2C1
+Test I2C2
+Test I2C3
+Test I2C4
+Test I2C5
+Test I2C6
+Test I2C7
+Test ADRESSAGE 
+
+
 # 9  Change Logs :
 
 V0-10 : Version de base
