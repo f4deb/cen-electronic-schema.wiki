@@ -73,6 +73,7 @@ J311 |	KK-4C-MALE-DROIT 	|KK-254| 	11111004
 
 
 # 7 PHOTOS
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/photo1.png)
 
 # 8  Validation de la carte
 
