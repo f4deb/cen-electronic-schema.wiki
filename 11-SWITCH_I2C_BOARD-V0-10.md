@@ -24,7 +24,7 @@ Cette carte doit :
 # 4  PCB
 
 # 5  Vues 3D
-![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/image.png)
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_SWITCH_BOARD/V0-10/3D.png)
 
 # 6  Nomenclature
 
