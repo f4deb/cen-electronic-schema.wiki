@@ -9,7 +9,7 @@ Cette carte doit :
 - Le coeur est un PCA9685
 - Être fixer sur 2 colonnettes
 - Avoir 1 Connecteur type kk pour la liaison I2C Master
-- Réglage de l'adresse à travers des switchs
+- Réglage de l'adresse à travers des ponts de soudure (voir photo)
 
 
 
