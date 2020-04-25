@@ -1,0 +1,41 @@
+# 1  Description de la carte I2C_COLOR_BAORD V0.20
+
+## 1.1 Présentation
+
+Cette a été conçu afin de visualiser facilement la posistion des balises detectees. 
+
+## 1.2  Cahier des charges
+Cette carte doit :
+- Permettre de commander 10 leds RGB
+- Être fixer sur 4 colonnettes
+- Avoir 1 Connecteur type kk pour la liaison I2C Master
+- Réglage de l'adresse à travers des ponts de soudure (voir photo)
+- Pour l'adressage, A0 est fixe a 0 pour le premier et a 1 pour le second PCA9685
+- Les bits d'addressage sont variables pour A1 -> A5
+
+# 2  Schéma fonctionnel
+
+
+# 3  Schéma Structurel
+
+# 4  PCB
+
+# 5  Vues 3D
+
+
+
+
+# 6  Nomenclature
+
+LABEL | Valeur |
+----- | -------|
+
+# 7 PHOTOS
+
+
+# 8  Validation de la carte
+
+
+# 9  Change Logs :
+
+V0-10 : Version de base
