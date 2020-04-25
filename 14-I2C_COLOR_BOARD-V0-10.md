@@ -81,3 +81,4 @@ Liste des tests :
 # 9  Change Logs :
 
 V0-10 : Version de base
+V0-20 : Correction serigraphie adresse A0 et A2
