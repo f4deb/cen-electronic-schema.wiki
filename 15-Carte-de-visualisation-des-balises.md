@@ -15,8 +15,12 @@ Cette carte doit :
 
 # 2  Schéma fonctionnel
 
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/RGB_PCA9685.png)
 
 # 3  Schéma Structurel
+
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/RGB_PCA9685-1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/RGB_PCA9685-2.png)
 
 # 4  PCB
 
