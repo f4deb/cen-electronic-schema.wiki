@@ -62,6 +62,7 @@ R625 | 330 |
 R626 | 0 |
 R627 | 0 |
 R628 | 0 |
+U601 | PCA9685PW |
 # 7 PHOTOS
 
 * L adresse de la carte en photo est "3". 
