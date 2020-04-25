@@ -23,7 +23,7 @@ Cette carte doit :
 ![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/RGB_PCA9685-2.png)
 
 # 4  PCB
-
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/PCB.png)
 # 5  Vues 3D
 
 ![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/3D1.png)
