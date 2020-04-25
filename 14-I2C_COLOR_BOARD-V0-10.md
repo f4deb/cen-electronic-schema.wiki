@@ -31,6 +31,15 @@ LABEL | Valeur | QTY |
 
 # 7 PHOTOS
 
+* L adresse de la carte en photo est "3". 
+
+Sans la soudure  = 0
+
+Avec la soudure  = 1
+
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_COLOR/V0-10/COLOR_I2C-1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/I2C_COLOR/V0-10/COLOR_I2C-2.png)
+
 # 8  Validation de la carte
 
 Liste des tests : 
