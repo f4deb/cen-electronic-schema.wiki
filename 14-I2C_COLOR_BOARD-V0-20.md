@@ -76,9 +76,9 @@ Avec la soudure  = 1
 
 # 8  Validation de la carte
 
-Liste des tests : 
-  Test Adresse 2
-  Test Adresse 5
+- Liste des tests : 
+  - Test Adresse 2
+  - Test Adresse 5
 
 # 9  Change Logs :
 
