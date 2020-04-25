@@ -38,8 +38,8 @@ LABEL | Valeur |
 
 # 7 PHOTOS
 
-![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/PHOTO1.png)
-![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/PHOTO2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/photo1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/pca9685_color/photo2.png)
 
 # 8  Validation de la carte
 
