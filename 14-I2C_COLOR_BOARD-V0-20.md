@@ -1,4 +1,4 @@
-# 1  Description de la carte I2C_COLOR_BAORD V0.10
+# 1  Description de la carte I2C_COLOR_BAORD V0.20
 
 ## 1.1 Présentation
 
