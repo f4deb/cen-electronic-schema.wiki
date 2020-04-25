@@ -29,10 +29,32 @@ Cette carte doit :
 
 # 6  Nomenclature
 
-LABEL | Valeur | QTY |
------------- | ------------- | --------------|
-
-
+LABEL | Valeur |
+----- | -------|
+D601 | RGB | 
+D602 | RGB | 
+D603 | RGB | 
+D604 | RGB |
+D605 | RGB |
+J601 | KK254-4-V |
+R603 | 10k |
+R604 | 10k |
+R606 | 47k |
+R607 | 10k |
+R608 | 47k |
+R609 | 10k |
+R610 | 47k |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R611 | 330 |
+R626 | 0 |
+R627 | 0 |
+R628 | 0 |
 # 7 PHOTOS
 
 * L adresse de la carte en photo est "3". 
