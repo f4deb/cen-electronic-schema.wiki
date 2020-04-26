@@ -1,4 +1,4 @@
-# 1  Description de la carte de visualisation des balises
+# 1  Description de la Color_TOF_Board
 
 ## 1.1 Présentation
 
