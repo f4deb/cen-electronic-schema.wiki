@@ -1,6 +1,6 @@
 # Installation de Kicad
 
-http://kicad-pcb.org/download/windows/
+https://kicad.org/download/windows/
 
 Installer Kidad, ainsi que Wing3D (à la fin de l'installation, celui-ci le propose et indiquez que vous souhaitez le faire)
 
